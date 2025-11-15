@@ -1,0 +1,28 @@
+﻿resource_category,material_name,unit,unit_price_DA
+material,Ciment (sac),sac,440
+material,Briques (u),u,23
+material,Faïence (m²),m2,800
+material,Marbre (m²),m2,10000
+material,Sable (m³),m3,500
+material,Eau (m³),m3,1
+material,Plinthe (ml),ml,200
+material,Carrelage (m²),m2,500
+material,Faux plafond (m²),m2,1800
+material,Plâtre (kg),kg,10
+material,Portes (u),u,25000
+material,Fenêtres (u),u,20000
+material,Vasistas (u),u,6000
+material,Évier (u),u,9000
+material,Lavabo (u),u,9000
+material,WC turc (u),u,5000
+material,Robinets (u),u,2500
+material,Tuyaux (m),m,200
+material,Quincaillerie électricité (forfait),forfait,10000
+material,Peinture (L),L,200
+material,Enduit (kg),kg,20
+material,Verre (m²),m2,4000
+material,Fourreau (m),m,200
+material,Tuyaux ADARA (m),m,300
+material,Vanne d'arrêt (u),u,1500
+material,Enrobé (m²),m2,1200
+material,divers materiel,forfait,50000

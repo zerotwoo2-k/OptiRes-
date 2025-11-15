@@ -1,0 +1,118 @@
+project,resource_category,resource_name,sum,mean,min,max
+P1,human,Chef d'équipe,34.0,4.25,1.0,7.0
+P1,human,Conducteur d'engins,8.0,1.0,1.0,1.0
+P1,human,Manœuvre,55.0,6.875,3.0,10.0
+P1,human,Maçon,23.0,4.6,3.0,5.0
+P1,human,Menuisier,6.0,2.0,2.0,2.0
+P1,human,Monteur réseaux AEP,8.0,2.0,2.0,2.0
+P1,human,Peintre,20.0,4.0,4.0,4.0
+P1,human,Plombier,8.0,2.0,2.0,2.0
+P1,human,Électricien,10.0,2.0,2.0,2.0
+P1,machine,Bétonnière,9.0,1.8,1.0,2.0
+P1,machine,Camion,34.0,4.25,1.0,7.0
+P1,machine,Chargeur,4.0,1.0,1.0,1.0
+P1,machine,Citerne,9.0,1.8,1.0,2.0
+P1,machine,Dumpper,34.0,4.25,2.0,6.0
+P1,machine,Outils d'électricité,5.0,1.0,1.0,1.0
+P1,machine,Outils de menuiserie,3.0,1.0,1.0,1.0
+P1,machine,Outils de plomberie,4.0,1.0,1.0,1.0
+P1,machine,Outils divers,13.0,2.1666666666666665,1.0,3.0
+P1,machine,Outils divers et plomberie,4.0,1.0,1.0,1.0
+P1,machine,Outils peinture,5.0,1.0,1.0,1.0
+P1,material,Briques (u),75000.0,15000.0,15000.0,15000.0
+P1,material,Carrelage (m²),3600.0,900.0,900.0,900.0
+P1,material,Ciment (sac),2800.0,560.0,400.0,600.0
+P1,material,Eau (m³),230.0,46.0,30.0,50.0
+P1,material,Enduit (kg),7500.0,1500.0,1500.0,1500.0
+P1,material,Enrobé (m²),2400.0,600.0,600.0,600.0
+P1,material,Faux plafond (m²),2400.0,600.0,600.0,600.0
+P1,material,Faïence (m²),750.0,150.0,150.0,150.0
+P1,material,Fenêtres (u),420.0,140.0,140.0,140.0
+P1,material,Fourreau (m),2400.0,600.0,600.0,600.0
+P1,material,Lavabo (u),160.0,40.0,40.0,40.0
+P1,material,Marbre (m²),400.0,80.0,80.0,80.0
+P1,material,Peinture (L),4000.0,800.0,800.0,800.0
+P1,material,Plinthe (ml),1600.0,400.0,400.0,400.0
+P1,material,Plâtre (kg),3200.0,800.0,800.0,800.0
+P1,material,Portes (u),540.0,180.0,180.0,180.0
+P1,material,Quincaillerie électricité (forfait),5.0,1.0,1.0,1.0
+P1,material,Robinets (u),480.0,120.0,120.0,120.0
+P1,material,Sable (m³),840.0,168.0,120.0,180.0
+P1,material,Tuyaux (m),4800.0,1200.0,1200.0,1200.0
+P1,material,Tuyaux ADARA (m),2400.0,600.0,600.0,600.0
+P1,material,Vanne d'arrêt (u),48.0,12.0,12.0,12.0
+P1,material,Vasistas (u),180.0,60.0,60.0,60.0
+P1,material,Verre (m²),1000.0,200.0,200.0,200.0
+P1,material,WC turc (u),160.0,40.0,40.0,40.0
+P1,material,Évier (u),160.0,40.0,40.0,40.0
+P2,human,Chauffeurs,52.0,7.428571428571429,2.0,14.0
+P2,human,Chef de chantier,52.0,7.428571428571429,2.0,14.0
+P2,human,Chef de projet,52.0,7.428571428571429,2.0,14.0
+P2,human,Chef de travaux,52.0,7.428571428571429,2.0,14.0
+P2,human,Manœuvre,52.0,7.428571428571429,2.0,14.0
+P2,human,Maçon,14.0,3.5,2.0,4.0
+P2,human,Menuisier,4.0,2.0,2.0,2.0
+P2,human,Peintre,8.0,2.0,2.0,2.0
+P2,human,Plombier,12.0,4.0,4.0,4.0
+P2,human,Électricien,8.0,2.0,2.0,2.0
+P2,machine,Bétonnière,14.0,3.5,2.0,4.0
+P2,machine,Camion,52.0,7.428571428571429,2.0,14.0
+P2,machine,Chargeur,6.0,2.0,2.0,2.0
+P2,machine,Citerne,14.0,3.5,2.0,4.0
+P2,machine,Dumpper,52.0,7.428571428571429,4.0,12.0
+P2,machine,Outils d'électricité,8.0,2.0,2.0,2.0
+P2,machine,Outils de menuiserie,4.0,2.0,2.0,2.0
+P2,machine,Outils divers,20.0,4.0,2.0,6.0
+P2,machine,Outils divers et plomberie,12.0,4.0,4.0,4.0
+P2,machine,Outils peinture,8.0,2.0,2.0,2.0
+P2,material,Accessoires bois et aluminium (forfait),4.0,2.0,2.0,2.0
+P2,material,Briques (u),120000.0,30000.0,30000.0,30000.0
+P2,material,Carrelage (m²),5400.0,1800.0,1800.0,1800.0
+P2,material,Châssis (u),240.0,120.0,120.0,120.0
+P2,material,Ciment (sac),4400.0,1100.0,800.0,1200.0
+P2,material,Eau (m³),360.0,90.0,60.0,100.0
+P2,material,Enduit (kg),12000.0,3000.0,3000.0,3000.0
+P2,material,Faux plafond (m²),3600.0,1200.0,1200.0,1200.0
+P2,material,Fenêtres (u),560.0,280.0,280.0,280.0
+P2,material,Lampe (u),800.0,200.0,200.0,200.0
+P2,material,Lavabo (u),240.0,80.0,80.0,80.0
+P2,material,Néon (u),400.0,100.0,100.0,100.0
+P2,material,Peinture vinyle et laque (L),6400.0,1600.0,1600.0,1600.0
+P2,material,Plinthe (ml),2400.0,800.0,800.0,800.0
+P2,material,Plâtre (kg),4800.0,1600.0,1600.0,1600.0
+P2,material,Portes (u),720.0,360.0,360.0,360.0
+P2,material,Prise + interrupteur (u),1600.0,400.0,400.0,400.0
+P2,material,Quincaillerie électricité (forfait),8.0,2.0,2.0,2.0
+P2,material,RIA (u),30.0,10.0,10.0,10.0
+P2,material,Robinets (u),720.0,240.0,240.0,240.0
+P2,material,Sable (m³),1320.0,330.0,240.0,360.0
+P2,material,Tuyauterie (m),9600.0,3200.0,3200.0,3200.0
+P2,material,Tuyauterie incendie (m),900.0,300.0,300.0,300.0
+P2,material,Vannes (u),36.0,12.0,12.0,12.0
+P2,material,WC anglais (u),120.0,40.0,40.0,40.0
+P2,material,WC turc (u),120.0,40.0,40.0,40.0
+P3,human,Chef d'atelier,38.0,4.75,2.0,7.0
+P3,human,Chef de projet,38.0,4.75,2.0,7.0
+P3,human,Conducteur d'engins ,29.0,3.625,2.0,6.0
+P3,human,Electricien,6.0,1.0,1.0,1.0
+P3,human,Maçons en béton,16.0,2.2857142857142856,1.0,4.0
+P3,human,Minuiserie,5.0,1.0,1.0,1.0
+P3,human,Ouvriers,85.0,10.625,5.0,16.0
+P3,human,Ouvriers étanchéité,6.0,3.0,3.0,3.0
+P3,human,Peintre,2.0,1.0,1.0,1.0
+P3,human,Plompier,5.0,1.0,1.0,1.0
+P3,human,Topographe ,7.0,1.75,1.0,3.0
+P3,machine,Bulldozer,4.0,2.0,2.0,2.0
+P3,machine,Camion,38.0,4.75,2.0,7.0
+P3,machine,Camion toupie,7.0,1.75,1.0,3.0
+P3,machine,Chargeur,4.0,2.0,2.0,2.0
+P3,machine,Chariot télescopique,16.0,2.6666666666666665,1.0,4.0
+P3,machine,Grue fixe,16.0,2.6666666666666665,1.0,4.0
+P3,machine,Pelle excavatrice,8.0,4.0,4.0,4.0
+P3,machine,Pompe à béton,7.0,1.75,1.0,3.0
+P3,material,Fournitures d'étanchéité,2.0,1.0,1.0,1.0
+P3,material,Fournitures de peinture diverses,2.0,1.0,1.0,1.0
+P3,material,Fournitures électriques diverses,6.0,1.0,1.0,1.0
+P3,material,Outils de menuiserie divers,5.0,1.0,1.0,1.0
+P3,material,Outils de plomberie divers,5.0,1.0,1.0,1.0
+P3,material,divers materiel ,38.0,4.75,2.0,7.0

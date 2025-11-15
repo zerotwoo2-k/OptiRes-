@@ -1,0 +1,1327 @@
+task_id,task_name,project,month,resource_category,resource_name,qty_required
+P1-T01,Lot Demolition et Depose,P1,1,human,Chef d'équipe,1.0
+P1-T01,Lot Demolition et Depose,P1,2,human,Chef d'équipe,1.0
+P1-T01,Lot Demolition et Depose,P1,3,human,Chef d'équipe,1.0
+P1-T01,Lot Demolition et Depose,P1,4,human,Chef d'équipe,1.0
+P1-T01,Lot Demolition et Depose,P1,1,human,Conducteur d'engins,1.0
+P1-T01,Lot Demolition et Depose,P1,2,human,Conducteur d'engins,1.0
+P1-T01,Lot Demolition et Depose,P1,3,human,Conducteur d'engins,1.0
+P1-T01,Lot Demolition et Depose,P1,4,human,Conducteur d'engins,1.0
+P1-T01,Lot Demolition et Depose,P1,1,human,Manœuvre,3.0
+P1-T01,Lot Demolition et Depose,P1,2,human,Manœuvre,3.0
+P1-T01,Lot Demolition et Depose,P1,3,human,Manœuvre,3.0
+P1-T01,Lot Demolition et Depose,P1,4,human,Manœuvre,3.0
+P1-T02,Lot Maçonnerie,P1,2,human,Chef d'équipe,1.0
+P1-T02,Lot Maçonnerie,P1,3,human,Chef d'équipe,1.0
+P1-T02,Lot Maçonnerie,P1,4,human,Chef d'équipe,1.0
+P1-T02,Lot Maçonnerie,P1,5,human,Chef d'équipe,1.0
+P1-T02,Lot Maçonnerie,P1,6,human,Chef d'équipe,1.0
+P1-T02,Lot Maçonnerie,P1,2,human,Manœuvre,2.0
+P1-T02,Lot Maçonnerie,P1,3,human,Manœuvre,2.0
+P1-T02,Lot Maçonnerie,P1,4,human,Manœuvre,2.0
+P1-T02,Lot Maçonnerie,P1,5,human,Manœuvre,2.0
+P1-T02,Lot Maçonnerie,P1,6,human,Manœuvre,2.0
+P1-T02,Lot Maçonnerie,P1,2,human,Maçon,3.0
+P1-T02,Lot Maçonnerie,P1,3,human,Maçon,3.0
+P1-T02,Lot Maçonnerie,P1,4,human,Maçon,3.0
+P1-T02,Lot Maçonnerie,P1,5,human,Maçon,3.0
+P1-T02,Lot Maçonnerie,P1,6,human,Maçon,3.0
+P1-T03,Lot Revetement,P1,3,human,Chef d'équipe,1.0
+P1-T03,Lot Revetement,P1,4,human,Chef d'équipe,1.0
+P1-T03,Lot Revetement,P1,5,human,Chef d'équipe,1.0
+P1-T03,Lot Revetement,P1,6,human,Chef d'équipe,1.0
+P1-T03,Lot Revetement,P1,3,human,Manœuvre,2.0
+P1-T03,Lot Revetement,P1,4,human,Manœuvre,2.0
+P1-T03,Lot Revetement,P1,5,human,Manœuvre,2.0
+P1-T03,Lot Revetement,P1,6,human,Manœuvre,2.0
+P1-T03,Lot Revetement,P1,3,human,Maçon,2.0
+P1-T03,Lot Revetement,P1,4,human,Maçon,2.0
+P1-T03,Lot Revetement,P1,5,human,Maçon,2.0
+P1-T03,Lot Revetement,P1,6,human,Maçon,2.0
+P1-T04,Lot ménuiserie,P1,4,human,Chef d'équipe,1.0
+P1-T04,Lot ménuiserie,P1,5,human,Chef d'équipe,1.0
+P1-T04,Lot ménuiserie,P1,6,human,Chef d'équipe,1.0
+P1-T04,Lot ménuiserie,P1,4,human,Manœuvre,1.0
+P1-T04,Lot ménuiserie,P1,5,human,Manœuvre,1.0
+P1-T04,Lot ménuiserie,P1,6,human,Manœuvre,1.0
+P1-T04,Lot ménuiserie,P1,4,human,Menuisier,2.0
+P1-T04,Lot ménuiserie,P1,5,human,Menuisier,2.0
+P1-T04,Lot ménuiserie,P1,6,human,Menuisier,2.0
+P1-T05,Lot Plomberie,P1,5,human,Chef d'équipe,1.0
+P1-T05,Lot Plomberie,P1,6,human,Chef d'équipe,1.0
+P1-T05,Lot Plomberie,P1,7,human,Chef d'équipe,1.0
+P1-T05,Lot Plomberie,P1,8,human,Chef d'équipe,1.0
+P1-T05,Lot Plomberie,P1,5,human,Manœuvre,1.0
+P1-T05,Lot Plomberie,P1,6,human,Manœuvre,1.0
+P1-T05,Lot Plomberie,P1,7,human,Manœuvre,1.0
+P1-T05,Lot Plomberie,P1,8,human,Manœuvre,1.0
+P1-T05,Lot Plomberie,P1,5,human,Plombier,2.0
+P1-T05,Lot Plomberie,P1,6,human,Plombier,2.0
+P1-T05,Lot Plomberie,P1,7,human,Plombier,2.0
+P1-T05,Lot Plomberie,P1,8,human,Plombier,2.0
+P1-T06,Lot Electricite,P1,3,human,Chef d'équipe,1.0
+P1-T06,Lot Electricite,P1,4,human,Chef d'équipe,1.0
+P1-T06,Lot Electricite,P1,5,human,Chef d'équipe,1.0
+P1-T06,Lot Electricite,P1,6,human,Chef d'équipe,1.0
+P1-T06,Lot Electricite,P1,7,human,Chef d'équipe,1.0
+P1-T06,Lot Electricite,P1,3,human,Manœuvre,1.0
+P1-T06,Lot Electricite,P1,4,human,Manœuvre,1.0
+P1-T06,Lot Electricite,P1,5,human,Manœuvre,1.0
+P1-T06,Lot Electricite,P1,6,human,Manœuvre,1.0
+P1-T06,Lot Electricite,P1,7,human,Manœuvre,1.0
+P1-T06,Lot Electricite,P1,3,human,Électricien,2.0
+P1-T06,Lot Electricite,P1,4,human,Électricien,2.0
+P1-T06,Lot Electricite,P1,5,human,Électricien,2.0
+P1-T06,Lot Electricite,P1,6,human,Électricien,2.0
+P1-T06,Lot Electricite,P1,7,human,Électricien,2.0
+P1-T07,Lot peinture,P1,4,human,Chef d'équipe,1.0
+P1-T07,Lot peinture,P1,5,human,Chef d'équipe,1.0
+P1-T07,Lot peinture,P1,6,human,Chef d'équipe,1.0
+P1-T07,Lot peinture,P1,7,human,Chef d'équipe,1.0
+P1-T07,Lot peinture,P1,8,human,Chef d'équipe,1.0
+P1-T07,Lot peinture,P1,4,human,Manœuvre,1.0
+P1-T07,Lot peinture,P1,5,human,Manœuvre,1.0
+P1-T07,Lot peinture,P1,6,human,Manœuvre,1.0
+P1-T07,Lot peinture,P1,7,human,Manœuvre,1.0
+P1-T07,Lot peinture,P1,8,human,Manœuvre,1.0
+P1-T07,Lot peinture,P1,4,human,Peintre,4.0
+P1-T07,Lot peinture,P1,5,human,Peintre,4.0
+P1-T07,Lot peinture,P1,6,human,Peintre,4.0
+P1-T07,Lot peinture,P1,7,human,Peintre,4.0
+P1-T07,Lot peinture,P1,8,human,Peintre,4.0
+P1-T08,Lot A E P,P1,5,human,Chef d'équipe,1.0
+P1-T08,Lot A E P,P1,6,human,Chef d'équipe,1.0
+P1-T08,Lot A E P,P1,7,human,Chef d'équipe,1.0
+P1-T08,Lot A E P,P1,8,human,Chef d'équipe,1.0
+P1-T08,Lot A E P,P1,5,human,Conducteur d'engins,1.0
+P1-T08,Lot A E P,P1,6,human,Conducteur d'engins,1.0
+P1-T08,Lot A E P,P1,7,human,Conducteur d'engins,1.0
+P1-T08,Lot A E P,P1,8,human,Conducteur d'engins,1.0
+P1-T08,Lot A E P,P1,5,human,Manœuvre,2.0
+P1-T08,Lot A E P,P1,6,human,Manœuvre,2.0
+P1-T08,Lot A E P,P1,7,human,Manœuvre,2.0
+P1-T08,Lot A E P,P1,8,human,Manœuvre,2.0
+P1-T08,Lot A E P,P1,5,human,Monteur réseaux AEP,2.0
+P1-T08,Lot A E P,P1,6,human,Monteur réseaux AEP,2.0
+P1-T08,Lot A E P,P1,7,human,Monteur réseaux AEP,2.0
+P1-T08,Lot A E P,P1,8,human,Monteur réseaux AEP,2.0
+P1-T01,Lot Demolition et Depose,P1,1,machine,Camion,1.0
+P1-T01,Lot Demolition et Depose,P1,2,machine,Camion,1.0
+P1-T01,Lot Demolition et Depose,P1,3,machine,Camion,1.0
+P1-T01,Lot Demolition et Depose,P1,4,machine,Camion,1.0
+P1-T01,Lot Demolition et Depose,P1,1,machine,Dumpper,2.0
+P1-T01,Lot Demolition et Depose,P1,2,machine,Dumpper,2.0
+P1-T01,Lot Demolition et Depose,P1,3,machine,Dumpper,2.0
+P1-T01,Lot Demolition et Depose,P1,4,machine,Dumpper,2.0
+P1-T01,Lot Demolition et Depose,P1,1,machine,Outils divers,1.0
+P1-T01,Lot Demolition et Depose,P1,2,machine,Outils divers,1.0
+P1-T01,Lot Demolition et Depose,P1,3,machine,Outils divers,1.0
+P1-T01,Lot Demolition et Depose,P1,4,machine,Outils divers,1.0
+P1-T02,Lot Maçonnerie,P1,2,machine,Camion,1.0
+P1-T02,Lot Maçonnerie,P1,3,machine,Camion,1.0
+P1-T02,Lot Maçonnerie,P1,4,machine,Camion,1.0
+P1-T02,Lot Maçonnerie,P1,5,machine,Camion,1.0
+P1-T02,Lot Maçonnerie,P1,6,machine,Camion,1.0
+P1-T02,Lot Maçonnerie,P1,2,machine,Bétonnière,1.0
+P1-T02,Lot Maçonnerie,P1,3,machine,Bétonnière,1.0
+P1-T02,Lot Maçonnerie,P1,4,machine,Bétonnière,1.0
+P1-T02,Lot Maçonnerie,P1,5,machine,Bétonnière,1.0
+P1-T02,Lot Maçonnerie,P1,6,machine,Bétonnière,1.0
+P1-T02,Lot Maçonnerie,P1,2,machine,Citerne,1.0
+P1-T02,Lot Maçonnerie,P1,3,machine,Citerne,1.0
+P1-T02,Lot Maçonnerie,P1,4,machine,Citerne,1.0
+P1-T02,Lot Maçonnerie,P1,5,machine,Citerne,1.0
+P1-T02,Lot Maçonnerie,P1,6,machine,Citerne,1.0
+P1-T02,Lot Maçonnerie,P1,2,machine,Dumpper,2.0
+P1-T02,Lot Maçonnerie,P1,3,machine,Dumpper,2.0
+P1-T02,Lot Maçonnerie,P1,4,machine,Dumpper,2.0
+P1-T02,Lot Maçonnerie,P1,5,machine,Dumpper,2.0
+P1-T02,Lot Maçonnerie,P1,6,machine,Dumpper,2.0
+P1-T02,Lot Maçonnerie,P1,2,machine,Outils divers,1.0
+P1-T02,Lot Maçonnerie,P1,3,machine,Outils divers,1.0
+P1-T02,Lot Maçonnerie,P1,4,machine,Outils divers,1.0
+P1-T02,Lot Maçonnerie,P1,5,machine,Outils divers,1.0
+P1-T02,Lot Maçonnerie,P1,6,machine,Outils divers,1.0
+P1-T03,Lot Revetement,P1,3,machine,Camion,1.0
+P1-T03,Lot Revetement,P1,4,machine,Camion,1.0
+P1-T03,Lot Revetement,P1,5,machine,Camion,1.0
+P1-T03,Lot Revetement,P1,6,machine,Camion,1.0
+P1-T03,Lot Revetement,P1,3,machine,Bétonnière,1.0
+P1-T03,Lot Revetement,P1,4,machine,Bétonnière,1.0
+P1-T03,Lot Revetement,P1,5,machine,Bétonnière,1.0
+P1-T03,Lot Revetement,P1,6,machine,Bétonnière,1.0
+P1-T03,Lot Revetement,P1,3,machine,Citerne,1.0
+P1-T03,Lot Revetement,P1,4,machine,Citerne,1.0
+P1-T03,Lot Revetement,P1,5,machine,Citerne,1.0
+P1-T03,Lot Revetement,P1,6,machine,Citerne,1.0
+P1-T03,Lot Revetement,P1,3,machine,Dumpper,2.0
+P1-T03,Lot Revetement,P1,4,machine,Dumpper,2.0
+P1-T03,Lot Revetement,P1,5,machine,Dumpper,2.0
+P1-T03,Lot Revetement,P1,6,machine,Dumpper,2.0
+P1-T03,Lot Revetement,P1,3,machine,Outils divers,1.0
+P1-T03,Lot Revetement,P1,4,machine,Outils divers,1.0
+P1-T03,Lot Revetement,P1,5,machine,Outils divers,1.0
+P1-T03,Lot Revetement,P1,6,machine,Outils divers,1.0
+P1-T04,Lot ménuiserie,P1,4,machine,Camion,1.0
+P1-T04,Lot ménuiserie,P1,5,machine,Camion,1.0
+P1-T04,Lot ménuiserie,P1,6,machine,Camion,1.0
+P1-T04,Lot ménuiserie,P1,4,machine,Outils de menuiserie,1.0
+P1-T04,Lot ménuiserie,P1,5,machine,Outils de menuiserie,1.0
+P1-T04,Lot ménuiserie,P1,6,machine,Outils de menuiserie,1.0
+P1-T05,Lot Plomberie,P1,5,machine,Camion,1.0
+P1-T05,Lot Plomberie,P1,6,machine,Camion,1.0
+P1-T05,Lot Plomberie,P1,7,machine,Camion,1.0
+P1-T05,Lot Plomberie,P1,8,machine,Camion,1.0
+P1-T05,Lot Plomberie,P1,5,machine,Outils de plomberie,1.0
+P1-T05,Lot Plomberie,P1,6,machine,Outils de plomberie,1.0
+P1-T05,Lot Plomberie,P1,7,machine,Outils de plomberie,1.0
+P1-T05,Lot Plomberie,P1,8,machine,Outils de plomberie,1.0
+P1-T06,Lot Electricite,P1,3,machine,Camion,1.0
+P1-T06,Lot Electricite,P1,4,machine,Camion,1.0
+P1-T06,Lot Electricite,P1,5,machine,Camion,1.0
+P1-T06,Lot Electricite,P1,6,machine,Camion,1.0
+P1-T06,Lot Electricite,P1,7,machine,Camion,1.0
+P1-T06,Lot Electricite,P1,3,machine,Outils d'électricité,1.0
+P1-T06,Lot Electricite,P1,4,machine,Outils d'électricité,1.0
+P1-T06,Lot Electricite,P1,5,machine,Outils d'électricité,1.0
+P1-T06,Lot Electricite,P1,6,machine,Outils d'électricité,1.0
+P1-T06,Lot Electricite,P1,7,machine,Outils d'électricité,1.0
+P1-T07,Lot peinture,P1,4,machine,Camion,1.0
+P1-T07,Lot peinture,P1,5,machine,Camion,1.0
+P1-T07,Lot peinture,P1,6,machine,Camion,1.0
+P1-T07,Lot peinture,P1,7,machine,Camion,1.0
+P1-T07,Lot peinture,P1,8,machine,Camion,1.0
+P1-T07,Lot peinture,P1,4,machine,Outils peinture,1.0
+P1-T07,Lot peinture,P1,5,machine,Outils peinture,1.0
+P1-T07,Lot peinture,P1,6,machine,Outils peinture,1.0
+P1-T07,Lot peinture,P1,7,machine,Outils peinture,1.0
+P1-T07,Lot peinture,P1,8,machine,Outils peinture,1.0
+P1-T08,Lot A E P,P1,5,machine,Camion,1.0
+P1-T08,Lot A E P,P1,6,machine,Camion,1.0
+P1-T08,Lot A E P,P1,7,machine,Camion,1.0
+P1-T08,Lot A E P,P1,8,machine,Camion,1.0
+P1-T08,Lot A E P,P1,5,machine,Chargeur,1.0
+P1-T08,Lot A E P,P1,6,machine,Chargeur,1.0
+P1-T08,Lot A E P,P1,7,machine,Chargeur,1.0
+P1-T08,Lot A E P,P1,8,machine,Chargeur,1.0
+P1-T08,Lot A E P,P1,5,machine,Dumpper,2.0
+P1-T08,Lot A E P,P1,6,machine,Dumpper,2.0
+P1-T08,Lot A E P,P1,7,machine,Dumpper,2.0
+P1-T08,Lot A E P,P1,8,machine,Dumpper,2.0
+P1-T08,Lot A E P,P1,5,machine,Outils divers et plomberie,1.0
+P1-T08,Lot A E P,P1,6,machine,Outils divers et plomberie,1.0
+P1-T08,Lot A E P,P1,7,machine,Outils divers et plomberie,1.0
+P1-T08,Lot A E P,P1,8,machine,Outils divers et plomberie,1.0
+P1-T02,Lot Maçonnerie,P1,2,material,Ciment (sac),400.0
+P1-T02,Lot Maçonnerie,P1,3,material,Ciment (sac),400.0
+P1-T02,Lot Maçonnerie,P1,4,material,Ciment (sac),400.0
+P1-T02,Lot Maçonnerie,P1,5,material,Ciment (sac),400.0
+P1-T02,Lot Maçonnerie,P1,6,material,Ciment (sac),400.0
+P1-T02,Lot Maçonnerie,P1,2,material,Briques (u),15000.0
+P1-T02,Lot Maçonnerie,P1,3,material,Briques (u),15000.0
+P1-T02,Lot Maçonnerie,P1,4,material,Briques (u),15000.0
+P1-T02,Lot Maçonnerie,P1,5,material,Briques (u),15000.0
+P1-T02,Lot Maçonnerie,P1,6,material,Briques (u),15000.0
+P1-T02,Lot Maçonnerie,P1,2,material,Faïence (m²),150.0
+P1-T02,Lot Maçonnerie,P1,3,material,Faïence (m²),150.0
+P1-T02,Lot Maçonnerie,P1,4,material,Faïence (m²),150.0
+P1-T02,Lot Maçonnerie,P1,5,material,Faïence (m²),150.0
+P1-T02,Lot Maçonnerie,P1,6,material,Faïence (m²),150.0
+P1-T02,Lot Maçonnerie,P1,2,material,Marbre (m²),80.0
+P1-T02,Lot Maçonnerie,P1,3,material,Marbre (m²),80.0
+P1-T02,Lot Maçonnerie,P1,4,material,Marbre (m²),80.0
+P1-T02,Lot Maçonnerie,P1,5,material,Marbre (m²),80.0
+P1-T02,Lot Maçonnerie,P1,6,material,Marbre (m²),80.0
+P1-T02,Lot Maçonnerie,P1,2,material,Sable (m³),120.0
+P1-T02,Lot Maçonnerie,P1,3,material,Sable (m³),120.0
+P1-T02,Lot Maçonnerie,P1,4,material,Sable (m³),120.0
+P1-T02,Lot Maçonnerie,P1,5,material,Sable (m³),120.0
+P1-T02,Lot Maçonnerie,P1,6,material,Sable (m³),120.0
+P1-T02,Lot Maçonnerie,P1,2,material,Eau (m³),30.0
+P1-T02,Lot Maçonnerie,P1,3,material,Eau (m³),30.0
+P1-T02,Lot Maçonnerie,P1,4,material,Eau (m³),30.0
+P1-T02,Lot Maçonnerie,P1,5,material,Eau (m³),30.0
+P1-T02,Lot Maçonnerie,P1,6,material,Eau (m³),30.0
+P1-T03,Lot Revetement,P1,3,material,Ciment (sac),200.0
+P1-T03,Lot Revetement,P1,4,material,Ciment (sac),200.0
+P1-T03,Lot Revetement,P1,5,material,Ciment (sac),200.0
+P1-T03,Lot Revetement,P1,6,material,Ciment (sac),200.0
+P1-T03,Lot Revetement,P1,3,material,Sable (m³),60.0
+P1-T03,Lot Revetement,P1,4,material,Sable (m³),60.0
+P1-T03,Lot Revetement,P1,5,material,Sable (m³),60.0
+P1-T03,Lot Revetement,P1,6,material,Sable (m³),60.0
+P1-T03,Lot Revetement,P1,3,material,Eau (m³),20.0
+P1-T03,Lot Revetement,P1,4,material,Eau (m³),20.0
+P1-T03,Lot Revetement,P1,5,material,Eau (m³),20.0
+P1-T03,Lot Revetement,P1,6,material,Eau (m³),20.0
+P1-T03,Lot Revetement,P1,3,material,Plinthe (ml),400.0
+P1-T03,Lot Revetement,P1,4,material,Plinthe (ml),400.0
+P1-T03,Lot Revetement,P1,5,material,Plinthe (ml),400.0
+P1-T03,Lot Revetement,P1,6,material,Plinthe (ml),400.0
+P1-T03,Lot Revetement,P1,3,material,Carrelage (m²),900.0
+P1-T03,Lot Revetement,P1,4,material,Carrelage (m²),900.0
+P1-T03,Lot Revetement,P1,5,material,Carrelage (m²),900.0
+P1-T03,Lot Revetement,P1,6,material,Carrelage (m²),900.0
+P1-T03,Lot Revetement,P1,3,material,Faux plafond (m²),600.0
+P1-T03,Lot Revetement,P1,4,material,Faux plafond (m²),600.0
+P1-T03,Lot Revetement,P1,5,material,Faux plafond (m²),600.0
+P1-T03,Lot Revetement,P1,6,material,Faux plafond (m²),600.0
+P1-T03,Lot Revetement,P1,3,material,Plâtre (kg),800.0
+P1-T03,Lot Revetement,P1,4,material,Plâtre (kg),800.0
+P1-T03,Lot Revetement,P1,5,material,Plâtre (kg),800.0
+P1-T03,Lot Revetement,P1,6,material,Plâtre (kg),800.0
+P1-T04,Lot ménuiserie,P1,4,material,Portes (u),180.0
+P1-T04,Lot ménuiserie,P1,5,material,Portes (u),180.0
+P1-T04,Lot ménuiserie,P1,6,material,Portes (u),180.0
+P1-T04,Lot ménuiserie,P1,4,material,Fenêtres (u),140.0
+P1-T04,Lot ménuiserie,P1,5,material,Fenêtres (u),140.0
+P1-T04,Lot ménuiserie,P1,6,material,Fenêtres (u),140.0
+P1-T04,Lot ménuiserie,P1,4,material,Vasistas (u),60.0
+P1-T04,Lot ménuiserie,P1,5,material,Vasistas (u),60.0
+P1-T04,Lot ménuiserie,P1,6,material,Vasistas (u),60.0
+P1-T05,Lot Plomberie,P1,5,material,Évier (u),40.0
+P1-T05,Lot Plomberie,P1,6,material,Évier (u),40.0
+P1-T05,Lot Plomberie,P1,7,material,Évier (u),40.0
+P1-T05,Lot Plomberie,P1,8,material,Évier (u),40.0
+P1-T05,Lot Plomberie,P1,5,material,Lavabo (u),40.0
+P1-T05,Lot Plomberie,P1,6,material,Lavabo (u),40.0
+P1-T05,Lot Plomberie,P1,7,material,Lavabo (u),40.0
+P1-T05,Lot Plomberie,P1,8,material,Lavabo (u),40.0
+P1-T05,Lot Plomberie,P1,5,material,WC turc (u),40.0
+P1-T05,Lot Plomberie,P1,6,material,WC turc (u),40.0
+P1-T05,Lot Plomberie,P1,7,material,WC turc (u),40.0
+P1-T05,Lot Plomberie,P1,8,material,WC turc (u),40.0
+P1-T05,Lot Plomberie,P1,5,material,Robinets (u),120.0
+P1-T05,Lot Plomberie,P1,6,material,Robinets (u),120.0
+P1-T05,Lot Plomberie,P1,7,material,Robinets (u),120.0
+P1-T05,Lot Plomberie,P1,8,material,Robinets (u),120.0
+P1-T05,Lot Plomberie,P1,5,material,Tuyaux (m),1200.0
+P1-T05,Lot Plomberie,P1,6,material,Tuyaux (m),1200.0
+P1-T05,Lot Plomberie,P1,7,material,Tuyaux (m),1200.0
+P1-T05,Lot Plomberie,P1,8,material,Tuyaux (m),1200.0
+P1-T06,Lot Electricite,P1,3,material,Quincaillerie électricité (forfait),1.0
+P1-T06,Lot Electricite,P1,4,material,Quincaillerie électricité (forfait),1.0
+P1-T06,Lot Electricite,P1,5,material,Quincaillerie électricité (forfait),1.0
+P1-T06,Lot Electricite,P1,6,material,Quincaillerie électricité (forfait),1.0
+P1-T06,Lot Electricite,P1,7,material,Quincaillerie électricité (forfait),1.0
+P1-T07,Lot peinture,P1,4,material,Peinture (L),800.0
+P1-T07,Lot peinture,P1,5,material,Peinture (L),800.0
+P1-T07,Lot peinture,P1,6,material,Peinture (L),800.0
+P1-T07,Lot peinture,P1,7,material,Peinture (L),800.0
+P1-T07,Lot peinture,P1,8,material,Peinture (L),800.0
+P1-T07,Lot peinture,P1,4,material,Enduit (kg),1500.0
+P1-T07,Lot peinture,P1,5,material,Enduit (kg),1500.0
+P1-T07,Lot peinture,P1,6,material,Enduit (kg),1500.0
+P1-T07,Lot peinture,P1,7,material,Enduit (kg),1500.0
+P1-T07,Lot peinture,P1,8,material,Enduit (kg),1500.0
+P1-T07,Lot peinture,P1,4,material,Verre (m²),200.0
+P1-T07,Lot peinture,P1,5,material,Verre (m²),200.0
+P1-T07,Lot peinture,P1,6,material,Verre (m²),200.0
+P1-T07,Lot peinture,P1,7,material,Verre (m²),200.0
+P1-T07,Lot peinture,P1,8,material,Verre (m²),200.0
+P1-T08,Lot A E P,P1,5,material,Fourreau (m),600.0
+P1-T08,Lot A E P,P1,6,material,Fourreau (m),600.0
+P1-T08,Lot A E P,P1,7,material,Fourreau (m),600.0
+P1-T08,Lot A E P,P1,8,material,Fourreau (m),600.0
+P1-T08,Lot A E P,P1,5,material,Tuyaux ADARA (m),600.0
+P1-T08,Lot A E P,P1,6,material,Tuyaux ADARA (m),600.0
+P1-T08,Lot A E P,P1,7,material,Tuyaux ADARA (m),600.0
+P1-T08,Lot A E P,P1,8,material,Tuyaux ADARA (m),600.0
+P1-T08,Lot A E P,P1,5,material,Vanne d'arrêt (u),12.0
+P1-T08,Lot A E P,P1,6,material,Vanne d'arrêt (u),12.0
+P1-T08,Lot A E P,P1,7,material,Vanne d'arrêt (u),12.0
+P1-T08,Lot A E P,P1,8,material,Vanne d'arrêt (u),12.0
+P1-T08,Lot A E P,P1,5,material,Enrobé (m²),600.0
+P1-T08,Lot A E P,P1,6,material,Enrobé (m²),600.0
+P1-T08,Lot A E P,P1,7,material,Enrobé (m²),600.0
+P1-T08,Lot A E P,P1,8,material,Enrobé (m²),600.0
+P2A-T01,Demolition et Depose,P2,1,human,Chef de travaux,1.0
+P2A-T01,Demolition et Depose,P2,2,human,Chef de travaux,1.0
+P2A-T01,Demolition et Depose,P2,3,human,Chef de travaux,1.0
+P2A-T01,Demolition et Depose,P2,1,human,Chef de projet,1.0
+P2A-T01,Demolition et Depose,P2,2,human,Chef de projet,1.0
+P2A-T01,Demolition et Depose,P2,3,human,Chef de projet,1.0
+P2A-T01,Demolition et Depose,P2,1,human,Chef de chantier,1.0
+P2A-T01,Demolition et Depose,P2,2,human,Chef de chantier,1.0
+P2A-T01,Demolition et Depose,P2,3,human,Chef de chantier,1.0
+P2A-T01,Demolition et Depose,P2,1,human,Chauffeurs,1.0
+P2A-T01,Demolition et Depose,P2,2,human,Chauffeurs,1.0
+P2A-T01,Demolition et Depose,P2,3,human,Chauffeurs,1.0
+P2A-T01,Demolition et Depose,P2,1,human,Manœuvre,1.0
+P2A-T01,Demolition et Depose,P2,2,human,Manœuvre,1.0
+P2A-T01,Demolition et Depose,P2,3,human,Manœuvre,1.0
+P2A-T01,Demolition et Depose,P2,1,machine,Camion,1.0
+P2A-T01,Demolition et Depose,P2,2,machine,Camion,1.0
+P2A-T01,Demolition et Depose,P2,3,machine,Camion,1.0
+P2A-T01,Demolition et Depose,P2,1,machine,Dumpper,2.0
+P2A-T01,Demolition et Depose,P2,2,machine,Dumpper,2.0
+P2A-T01,Demolition et Depose,P2,3,machine,Dumpper,2.0
+P2A-T01,Demolition et Depose,P2,1,machine,Outils divers,1.0
+P2A-T01,Demolition et Depose,P2,2,machine,Outils divers,1.0
+P2A-T01,Demolition et Depose,P2,3,machine,Outils divers,1.0
+P2A-T02,Maçonnerie et enduit,P2,2,human,Chef de travaux,1.0
+P2A-T02,Maçonnerie et enduit,P2,3,human,Chef de travaux,1.0
+P2A-T02,Maçonnerie et enduit,P2,4,human,Chef de travaux,1.0
+P2A-T02,Maçonnerie et enduit,P2,5,human,Chef de travaux,1.0
+P2A-T02,Maçonnerie et enduit,P2,2,human,Chef de projet,1.0
+P2A-T02,Maçonnerie et enduit,P2,3,human,Chef de projet,1.0
+P2A-T02,Maçonnerie et enduit,P2,4,human,Chef de projet,1.0
+P2A-T02,Maçonnerie et enduit,P2,5,human,Chef de projet,1.0
+P2A-T02,Maçonnerie et enduit,P2,2,human,Chef de chantier,1.0
+P2A-T02,Maçonnerie et enduit,P2,3,human,Chef de chantier,1.0
+P2A-T02,Maçonnerie et enduit,P2,4,human,Chef de chantier,1.0
+P2A-T02,Maçonnerie et enduit,P2,5,human,Chef de chantier,1.0
+P2A-T02,Maçonnerie et enduit,P2,2,human,Chauffeurs,1.0
+P2A-T02,Maçonnerie et enduit,P2,3,human,Chauffeurs,1.0
+P2A-T02,Maçonnerie et enduit,P2,4,human,Chauffeurs,1.0
+P2A-T02,Maçonnerie et enduit,P2,5,human,Chauffeurs,1.0
+P2A-T02,Maçonnerie et enduit,P2,2,human,Maçon,1.0
+P2A-T02,Maçonnerie et enduit,P2,3,human,Maçon,1.0
+P2A-T02,Maçonnerie et enduit,P2,4,human,Maçon,1.0
+P2A-T02,Maçonnerie et enduit,P2,5,human,Maçon,1.0
+P2A-T02,Maçonnerie et enduit,P2,2,human,Manœuvre,1.0
+P2A-T02,Maçonnerie et enduit,P2,3,human,Manœuvre,1.0
+P2A-T02,Maçonnerie et enduit,P2,4,human,Manœuvre,1.0
+P2A-T02,Maçonnerie et enduit,P2,5,human,Manœuvre,1.0
+P2A-T02,Maçonnerie et enduit,P2,2,machine,Camion,1.0
+P2A-T02,Maçonnerie et enduit,P2,3,machine,Camion,1.0
+P2A-T02,Maçonnerie et enduit,P2,4,machine,Camion,1.0
+P2A-T02,Maçonnerie et enduit,P2,5,machine,Camion,1.0
+P2A-T02,Maçonnerie et enduit,P2,2,machine,Bétonnière,1.0
+P2A-T02,Maçonnerie et enduit,P2,3,machine,Bétonnière,1.0
+P2A-T02,Maçonnerie et enduit,P2,4,machine,Bétonnière,1.0
+P2A-T02,Maçonnerie et enduit,P2,5,machine,Bétonnière,1.0
+P2A-T02,Maçonnerie et enduit,P2,2,machine,Citerne,1.0
+P2A-T02,Maçonnerie et enduit,P2,3,machine,Citerne,1.0
+P2A-T02,Maçonnerie et enduit,P2,4,machine,Citerne,1.0
+P2A-T02,Maçonnerie et enduit,P2,5,machine,Citerne,1.0
+P2A-T02,Maçonnerie et enduit,P2,2,machine,Dumpper,2.0
+P2A-T02,Maçonnerie et enduit,P2,3,machine,Dumpper,2.0
+P2A-T02,Maçonnerie et enduit,P2,4,machine,Dumpper,2.0
+P2A-T02,Maçonnerie et enduit,P2,5,machine,Dumpper,2.0
+P2A-T02,Maçonnerie et enduit,P2,2,machine,Outils divers,1.0
+P2A-T02,Maçonnerie et enduit,P2,3,machine,Outils divers,1.0
+P2A-T02,Maçonnerie et enduit,P2,4,machine,Outils divers,1.0
+P2A-T02,Maçonnerie et enduit,P2,5,machine,Outils divers,1.0
+P2A-T02,Maçonnerie et enduit,P2,2,material,Ciment (sac),400.0
+P2A-T02,Maçonnerie et enduit,P2,3,material,Ciment (sac),400.0
+P2A-T02,Maçonnerie et enduit,P2,4,material,Ciment (sac),400.0
+P2A-T02,Maçonnerie et enduit,P2,5,material,Ciment (sac),400.0
+P2A-T02,Maçonnerie et enduit,P2,2,material,Briques (u),15000.0
+P2A-T02,Maçonnerie et enduit,P2,3,material,Briques (u),15000.0
+P2A-T02,Maçonnerie et enduit,P2,4,material,Briques (u),15000.0
+P2A-T02,Maçonnerie et enduit,P2,5,material,Briques (u),15000.0
+P2A-T02,Maçonnerie et enduit,P2,2,material,Sable (m³),120.0
+P2A-T02,Maçonnerie et enduit,P2,3,material,Sable (m³),120.0
+P2A-T02,Maçonnerie et enduit,P2,4,material,Sable (m³),120.0
+P2A-T02,Maçonnerie et enduit,P2,5,material,Sable (m³),120.0
+P2A-T02,Maçonnerie et enduit,P2,2,material,Eau (m³),30.0
+P2A-T02,Maçonnerie et enduit,P2,3,material,Eau (m³),30.0
+P2A-T02,Maçonnerie et enduit,P2,4,material,Eau (m³),30.0
+P2A-T02,Maçonnerie et enduit,P2,5,material,Eau (m³),30.0
+P2A-T03,Revetement,P2,3,human,Chef de travaux,1.0
+P2A-T03,Revetement,P2,4,human,Chef de travaux,1.0
+P2A-T03,Revetement,P2,5,human,Chef de travaux,1.0
+P2A-T03,Revetement,P2,3,human,Chef de projet,1.0
+P2A-T03,Revetement,P2,4,human,Chef de projet,1.0
+P2A-T03,Revetement,P2,5,human,Chef de projet,1.0
+P2A-T03,Revetement,P2,3,human,Chef de chantier,1.0
+P2A-T03,Revetement,P2,4,human,Chef de chantier,1.0
+P2A-T03,Revetement,P2,5,human,Chef de chantier,1.0
+P2A-T03,Revetement,P2,3,human,Chauffeurs,1.0
+P2A-T03,Revetement,P2,4,human,Chauffeurs,1.0
+P2A-T03,Revetement,P2,5,human,Chauffeurs,1.0
+P2A-T03,Revetement,P2,3,human,Maçon,1.0
+P2A-T03,Revetement,P2,4,human,Maçon,1.0
+P2A-T03,Revetement,P2,5,human,Maçon,1.0
+P2A-T03,Revetement,P2,3,human,Manœuvre,1.0
+P2A-T03,Revetement,P2,4,human,Manœuvre,1.0
+P2A-T03,Revetement,P2,5,human,Manœuvre,1.0
+P2A-T03,Revetement,P2,3,machine,Camion,1.0
+P2A-T03,Revetement,P2,4,machine,Camion,1.0
+P2A-T03,Revetement,P2,5,machine,Camion,1.0
+P2A-T03,Revetement,P2,3,machine,Bétonnière,1.0
+P2A-T03,Revetement,P2,4,machine,Bétonnière,1.0
+P2A-T03,Revetement,P2,5,machine,Bétonnière,1.0
+P2A-T03,Revetement,P2,3,machine,Citerne,1.0
+P2A-T03,Revetement,P2,4,machine,Citerne,1.0
+P2A-T03,Revetement,P2,5,machine,Citerne,1.0
+P2A-T03,Revetement,P2,3,machine,Dumpper,2.0
+P2A-T03,Revetement,P2,4,machine,Dumpper,2.0
+P2A-T03,Revetement,P2,5,machine,Dumpper,2.0
+P2A-T03,Revetement,P2,3,machine,Outils divers,1.0
+P2A-T03,Revetement,P2,4,machine,Outils divers,1.0
+P2A-T03,Revetement,P2,5,machine,Outils divers,1.0
+P2A-T03,Revetement,P2,3,material,Ciment (sac),200.0
+P2A-T03,Revetement,P2,4,material,Ciment (sac),200.0
+P2A-T03,Revetement,P2,5,material,Ciment (sac),200.0
+P2A-T03,Revetement,P2,3,material,Sable (m³),60.0
+P2A-T03,Revetement,P2,4,material,Sable (m³),60.0
+P2A-T03,Revetement,P2,5,material,Sable (m³),60.0
+P2A-T03,Revetement,P2,3,material,Eau (m³),20.0
+P2A-T03,Revetement,P2,4,material,Eau (m³),20.0
+P2A-T03,Revetement,P2,5,material,Eau (m³),20.0
+P2A-T03,Revetement,P2,3,material,Plinthe (ml),400.0
+P2A-T03,Revetement,P2,4,material,Plinthe (ml),400.0
+P2A-T03,Revetement,P2,5,material,Plinthe (ml),400.0
+P2A-T03,Revetement,P2,3,material,Carrelage (m²),900.0
+P2A-T03,Revetement,P2,4,material,Carrelage (m²),900.0
+P2A-T03,Revetement,P2,5,material,Carrelage (m²),900.0
+P2A-T03,Revetement,P2,3,material,Faux plafond (m²),600.0
+P2A-T03,Revetement,P2,4,material,Faux plafond (m²),600.0
+P2A-T03,Revetement,P2,5,material,Faux plafond (m²),600.0
+P2A-T03,Revetement,P2,3,material,Plâtre (kg),800.0
+P2A-T03,Revetement,P2,4,material,Plâtre (kg),800.0
+P2A-T03,Revetement,P2,5,material,Plâtre (kg),800.0
+P2A-T04,Ménuiserie,P2,4,human,Chef de travaux,1.0
+P2A-T04,Ménuiserie,P2,5,human,Chef de travaux,1.0
+P2A-T04,Ménuiserie,P2,4,human,Chef de projet,1.0
+P2A-T04,Ménuiserie,P2,5,human,Chef de projet,1.0
+P2A-T04,Ménuiserie,P2,4,human,Chef de chantier,1.0
+P2A-T04,Ménuiserie,P2,5,human,Chef de chantier,1.0
+P2A-T04,Ménuiserie,P2,4,human,Chauffeurs,1.0
+P2A-T04,Ménuiserie,P2,5,human,Chauffeurs,1.0
+P2A-T04,Ménuiserie,P2,4,human,Menuisier,1.0
+P2A-T04,Ménuiserie,P2,5,human,Menuisier,1.0
+P2A-T04,Ménuiserie,P2,4,human,Manœuvre,1.0
+P2A-T04,Ménuiserie,P2,5,human,Manœuvre,1.0
+P2A-T04,Ménuiserie,P2,4,machine,Camion,1.0
+P2A-T04,Ménuiserie,P2,5,machine,Camion,1.0
+P2A-T04,Ménuiserie,P2,4,machine,Outils de menuiserie,1.0
+P2A-T04,Ménuiserie,P2,5,machine,Outils de menuiserie,1.0
+P2A-T04,Ménuiserie,P2,4,material,Portes (u),180.0
+P2A-T04,Ménuiserie,P2,5,material,Portes (u),180.0
+P2A-T04,Ménuiserie,P2,4,material,Fenêtres (u),140.0
+P2A-T04,Ménuiserie,P2,5,material,Fenêtres (u),140.0
+P2A-T04,Ménuiserie,P2,4,material,Châssis (u),60.0
+P2A-T04,Ménuiserie,P2,5,material,Châssis (u),60.0
+P2A-T04,Ménuiserie,P2,4,material,Accessoires bois et aluminium (forfait),1.0
+P2A-T04,Ménuiserie,P2,5,material,Accessoires bois et aluminium (forfait),1.0
+P2A-T05,Appareillage et commandes,P2,3,human,Chef de travaux,1.0
+P2A-T05,Appareillage et commandes,P2,4,human,Chef de travaux,1.0
+P2A-T05,Appareillage et commandes,P2,5,human,Chef de travaux,1.0
+P2A-T05,Appareillage et commandes,P2,6,human,Chef de travaux,1.0
+P2A-T05,Appareillage et commandes,P2,3,human,Chef de projet,1.0
+P2A-T05,Appareillage et commandes,P2,4,human,Chef de projet,1.0
+P2A-T05,Appareillage et commandes,P2,5,human,Chef de projet,1.0
+P2A-T05,Appareillage et commandes,P2,6,human,Chef de projet,1.0
+P2A-T05,Appareillage et commandes,P2,3,human,Chef de chantier,1.0
+P2A-T05,Appareillage et commandes,P2,4,human,Chef de chantier,1.0
+P2A-T05,Appareillage et commandes,P2,5,human,Chef de chantier,1.0
+P2A-T05,Appareillage et commandes,P2,6,human,Chef de chantier,1.0
+P2A-T05,Appareillage et commandes,P2,3,human,Chauffeurs,1.0
+P2A-T05,Appareillage et commandes,P2,4,human,Chauffeurs,1.0
+P2A-T05,Appareillage et commandes,P2,5,human,Chauffeurs,1.0
+P2A-T05,Appareillage et commandes,P2,6,human,Chauffeurs,1.0
+P2A-T05,Appareillage et commandes,P2,3,human,Électricien,1.0
+P2A-T05,Appareillage et commandes,P2,4,human,Électricien,1.0
+P2A-T05,Appareillage et commandes,P2,5,human,Électricien,1.0
+P2A-T05,Appareillage et commandes,P2,6,human,Électricien,1.0
+P2A-T05,Appareillage et commandes,P2,3,human,Manœuvre,1.0
+P2A-T05,Appareillage et commandes,P2,4,human,Manœuvre,1.0
+P2A-T05,Appareillage et commandes,P2,5,human,Manœuvre,1.0
+P2A-T05,Appareillage et commandes,P2,6,human,Manœuvre,1.0
+P2A-T05,Appareillage et commandes,P2,3,machine,Camion,1.0
+P2A-T05,Appareillage et commandes,P2,4,machine,Camion,1.0
+P2A-T05,Appareillage et commandes,P2,5,machine,Camion,1.0
+P2A-T05,Appareillage et commandes,P2,6,machine,Camion,1.0
+P2A-T05,Appareillage et commandes,P2,3,machine,Outils d'électricité,1.0
+P2A-T05,Appareillage et commandes,P2,4,machine,Outils d'électricité,1.0
+P2A-T05,Appareillage et commandes,P2,5,machine,Outils d'électricité,1.0
+P2A-T05,Appareillage et commandes,P2,6,machine,Outils d'électricité,1.0
+P2A-T05,Appareillage et commandes,P2,3,material,Lampe (u),100.0
+P2A-T05,Appareillage et commandes,P2,4,material,Lampe (u),100.0
+P2A-T05,Appareillage et commandes,P2,5,material,Lampe (u),100.0
+P2A-T05,Appareillage et commandes,P2,6,material,Lampe (u),100.0
+P2A-T05,Appareillage et commandes,P2,3,material,Néon (u),50.0
+P2A-T05,Appareillage et commandes,P2,4,material,Néon (u),50.0
+P2A-T05,Appareillage et commandes,P2,5,material,Néon (u),50.0
+P2A-T05,Appareillage et commandes,P2,6,material,Néon (u),50.0
+P2A-T05,Appareillage et commandes,P2,3,material,Prise + interrupteur (u),200.0
+P2A-T05,Appareillage et commandes,P2,4,material,Prise + interrupteur (u),200.0
+P2A-T05,Appareillage et commandes,P2,5,material,Prise + interrupteur (u),200.0
+P2A-T05,Appareillage et commandes,P2,6,material,Prise + interrupteur (u),200.0
+P2A-T05,Appareillage et commandes,P2,3,material,Quincaillerie électricité (forfait),1.0
+P2A-T05,Appareillage et commandes,P2,4,material,Quincaillerie électricité (forfait),1.0
+P2A-T05,Appareillage et commandes,P2,5,material,Quincaillerie électricité (forfait),1.0
+P2A-T05,Appareillage et commandes,P2,6,material,Quincaillerie électricité (forfait),1.0
+P2A-T06,Lot peinture,P2,4,human,Chef de travaux,1.0
+P2A-T06,Lot peinture,P2,5,human,Chef de travaux,1.0
+P2A-T06,Lot peinture,P2,6,human,Chef de travaux,1.0
+P2A-T06,Lot peinture,P2,7,human,Chef de travaux,1.0
+P2A-T06,Lot peinture,P2,4,human,Chef de projet,1.0
+P2A-T06,Lot peinture,P2,5,human,Chef de projet,1.0
+P2A-T06,Lot peinture,P2,6,human,Chef de projet,1.0
+P2A-T06,Lot peinture,P2,7,human,Chef de projet,1.0
+P2A-T06,Lot peinture,P2,4,human,Chef de chantier,1.0
+P2A-T06,Lot peinture,P2,5,human,Chef de chantier,1.0
+P2A-T06,Lot peinture,P2,6,human,Chef de chantier,1.0
+P2A-T06,Lot peinture,P2,7,human,Chef de chantier,1.0
+P2A-T06,Lot peinture,P2,4,human,Chauffeurs,1.0
+P2A-T06,Lot peinture,P2,5,human,Chauffeurs,1.0
+P2A-T06,Lot peinture,P2,6,human,Chauffeurs,1.0
+P2A-T06,Lot peinture,P2,7,human,Chauffeurs,1.0
+P2A-T06,Lot peinture,P2,4,human,Peintre,1.0
+P2A-T06,Lot peinture,P2,5,human,Peintre,1.0
+P2A-T06,Lot peinture,P2,6,human,Peintre,1.0
+P2A-T06,Lot peinture,P2,7,human,Peintre,1.0
+P2A-T06,Lot peinture,P2,4,human,Manœuvre,1.0
+P2A-T06,Lot peinture,P2,5,human,Manœuvre,1.0
+P2A-T06,Lot peinture,P2,6,human,Manœuvre,1.0
+P2A-T06,Lot peinture,P2,7,human,Manœuvre,1.0
+P2A-T06,Lot peinture,P2,4,machine,Camion,1.0
+P2A-T06,Lot peinture,P2,5,machine,Camion,1.0
+P2A-T06,Lot peinture,P2,6,machine,Camion,1.0
+P2A-T06,Lot peinture,P2,7,machine,Camion,1.0
+P2A-T06,Lot peinture,P2,4,machine,Outils peinture,1.0
+P2A-T06,Lot peinture,P2,5,machine,Outils peinture,1.0
+P2A-T06,Lot peinture,P2,6,machine,Outils peinture,1.0
+P2A-T06,Lot peinture,P2,7,machine,Outils peinture,1.0
+P2A-T06,Lot peinture,P2,4,material,Peinture vinyle et laque (L),800.0
+P2A-T06,Lot peinture,P2,5,material,Peinture vinyle et laque (L),800.0
+P2A-T06,Lot peinture,P2,6,material,Peinture vinyle et laque (L),800.0
+P2A-T06,Lot peinture,P2,7,material,Peinture vinyle et laque (L),800.0
+P2A-T06,Lot peinture,P2,4,material,Enduit (kg),1500.0
+P2A-T06,Lot peinture,P2,5,material,Enduit (kg),1500.0
+P2A-T06,Lot peinture,P2,6,material,Enduit (kg),1500.0
+P2A-T06,Lot peinture,P2,7,material,Enduit (kg),1500.0
+P2A-T07,Lot Plomberie,P2,5,human,Chef de travaux,1.0
+P2A-T07,Lot Plomberie,P2,6,human,Chef de travaux,1.0
+P2A-T07,Lot Plomberie,P2,7,human,Chef de travaux,1.0
+P2A-T07,Lot Plomberie,P2,5,human,Chef de projet,1.0
+P2A-T07,Lot Plomberie,P2,6,human,Chef de projet,1.0
+P2A-T07,Lot Plomberie,P2,7,human,Chef de projet,1.0
+P2A-T07,Lot Plomberie,P2,5,human,Chef de chantier,1.0
+P2A-T07,Lot Plomberie,P2,6,human,Chef de chantier,1.0
+P2A-T07,Lot Plomberie,P2,7,human,Chef de chantier,1.0
+P2A-T07,Lot Plomberie,P2,5,human,Chauffeurs,1.0
+P2A-T07,Lot Plomberie,P2,6,human,Chauffeurs,1.0
+P2A-T07,Lot Plomberie,P2,7,human,Chauffeurs,1.0
+P2A-T07,Lot Plomberie,P2,5,human,Plombier,1.0
+P2A-T07,Lot Plomberie,P2,6,human,Plombier,1.0
+P2A-T07,Lot Plomberie,P2,7,human,Plombier,1.0
+P2A-T07,Lot Plomberie,P2,5,human,Manœuvre,1.0
+P2A-T07,Lot Plomberie,P2,6,human,Manœuvre,1.0
+P2A-T07,Lot Plomberie,P2,7,human,Manœuvre,1.0
+P2A-T07,Lot Plomberie,P2,5,machine,Camion,1.0
+P2A-T07,Lot Plomberie,P2,6,machine,Camion,1.0
+P2A-T07,Lot Plomberie,P2,7,machine,Camion,1.0
+P2A-T07,Lot Plomberie,P2,5,machine,Chargeur,1.0
+P2A-T07,Lot Plomberie,P2,6,machine,Chargeur,1.0
+P2A-T07,Lot Plomberie,P2,7,machine,Chargeur,1.0
+P2A-T07,Lot Plomberie,P2,5,machine,Dumpper,2.0
+P2A-T07,Lot Plomberie,P2,6,machine,Dumpper,2.0
+P2A-T07,Lot Plomberie,P2,7,machine,Dumpper,2.0
+P2A-T07,Lot Plomberie,P2,5,machine,Outils divers et plomberie,1.0
+P2A-T07,Lot Plomberie,P2,6,machine,Outils divers et plomberie,1.0
+P2A-T07,Lot Plomberie,P2,7,machine,Outils divers et plomberie,1.0
+P2A-T07,Lot Plomberie,P2,5,material,WC anglais (u),20.0
+P2A-T07,Lot Plomberie,P2,6,material,WC anglais (u),20.0
+P2A-T07,Lot Plomberie,P2,7,material,WC anglais (u),20.0
+P2A-T07,Lot Plomberie,P2,5,material,WC turc (u),20.0
+P2A-T07,Lot Plomberie,P2,6,material,WC turc (u),20.0
+P2A-T07,Lot Plomberie,P2,7,material,WC turc (u),20.0
+P2A-T07,Lot Plomberie,P2,5,material,Lavabo (u),40.0
+P2A-T07,Lot Plomberie,P2,6,material,Lavabo (u),40.0
+P2A-T07,Lot Plomberie,P2,7,material,Lavabo (u),40.0
+P2A-T07,Lot Plomberie,P2,5,material,Robinets (u),120.0
+P2A-T07,Lot Plomberie,P2,6,material,Robinets (u),120.0
+P2A-T07,Lot Plomberie,P2,7,material,Robinets (u),120.0
+P2A-T07,Lot Plomberie,P2,5,material,Tuyauterie (m),1200.0
+P2A-T07,Lot Plomberie,P2,6,material,Tuyauterie (m),1200.0
+P2A-T07,Lot Plomberie,P2,7,material,Tuyauterie (m),1200.0
+P2B-T01,Demolition et Depose,P2,1,human,Chef de travaux,1.0
+P2B-T01,Demolition et Depose,P2,2,human,Chef de travaux,1.0
+P2B-T01,Demolition et Depose,P2,3,human,Chef de travaux,1.0
+P2B-T01,Demolition et Depose,P2,1,human,Chef de projet,1.0
+P2B-T01,Demolition et Depose,P2,2,human,Chef de projet,1.0
+P2B-T01,Demolition et Depose,P2,3,human,Chef de projet,1.0
+P2B-T01,Demolition et Depose,P2,1,human,Chef de chantier,1.0
+P2B-T01,Demolition et Depose,P2,2,human,Chef de chantier,1.0
+P2B-T01,Demolition et Depose,P2,3,human,Chef de chantier,1.0
+P2B-T01,Demolition et Depose,P2,1,human,Chauffeurs,1.0
+P2B-T01,Demolition et Depose,P2,2,human,Chauffeurs,1.0
+P2B-T01,Demolition et Depose,P2,3,human,Chauffeurs,1.0
+P2B-T01,Demolition et Depose,P2,1,human,Manœuvre,1.0
+P2B-T01,Demolition et Depose,P2,2,human,Manœuvre,1.0
+P2B-T01,Demolition et Depose,P2,3,human,Manœuvre,1.0
+P2B-T01,Demolition et Depose,P2,1,machine,Camion,1.0
+P2B-T01,Demolition et Depose,P2,2,machine,Camion,1.0
+P2B-T01,Demolition et Depose,P2,3,machine,Camion,1.0
+P2B-T01,Demolition et Depose,P2,1,machine,Dumpper,2.0
+P2B-T01,Demolition et Depose,P2,2,machine,Dumpper,2.0
+P2B-T01,Demolition et Depose,P2,3,machine,Dumpper,2.0
+P2B-T01,Demolition et Depose,P2,1,machine,Outils divers,1.0
+P2B-T01,Demolition et Depose,P2,2,machine,Outils divers,1.0
+P2B-T01,Demolition et Depose,P2,3,machine,Outils divers,1.0
+P2B-T02,Maçonnerie et enduit,P2,2,human,Chef de travaux,1.0
+P2B-T02,Maçonnerie et enduit,P2,3,human,Chef de travaux,1.0
+P2B-T02,Maçonnerie et enduit,P2,4,human,Chef de travaux,1.0
+P2B-T02,Maçonnerie et enduit,P2,5,human,Chef de travaux,1.0
+P2B-T02,Maçonnerie et enduit,P2,2,human,Chef de projet,1.0
+P2B-T02,Maçonnerie et enduit,P2,3,human,Chef de projet,1.0
+P2B-T02,Maçonnerie et enduit,P2,4,human,Chef de projet,1.0
+P2B-T02,Maçonnerie et enduit,P2,5,human,Chef de projet,1.0
+P2B-T02,Maçonnerie et enduit,P2,2,human,Chef de chantier,1.0
+P2B-T02,Maçonnerie et enduit,P2,3,human,Chef de chantier,1.0
+P2B-T02,Maçonnerie et enduit,P2,4,human,Chef de chantier,1.0
+P2B-T02,Maçonnerie et enduit,P2,5,human,Chef de chantier,1.0
+P2B-T02,Maçonnerie et enduit,P2,2,human,Chauffeurs,1.0
+P2B-T02,Maçonnerie et enduit,P2,3,human,Chauffeurs,1.0
+P2B-T02,Maçonnerie et enduit,P2,4,human,Chauffeurs,1.0
+P2B-T02,Maçonnerie et enduit,P2,5,human,Chauffeurs,1.0
+P2B-T02,Maçonnerie et enduit,P2,2,human,Maçon,1.0
+P2B-T02,Maçonnerie et enduit,P2,3,human,Maçon,1.0
+P2B-T02,Maçonnerie et enduit,P2,4,human,Maçon,1.0
+P2B-T02,Maçonnerie et enduit,P2,5,human,Maçon,1.0
+P2B-T02,Maçonnerie et enduit,P2,2,human,Manœuvre,1.0
+P2B-T02,Maçonnerie et enduit,P2,3,human,Manœuvre,1.0
+P2B-T02,Maçonnerie et enduit,P2,4,human,Manœuvre,1.0
+P2B-T02,Maçonnerie et enduit,P2,5,human,Manœuvre,1.0
+P2B-T02,Maçonnerie et enduit,P2,2,machine,Camion,1.0
+P2B-T02,Maçonnerie et enduit,P2,3,machine,Camion,1.0
+P2B-T02,Maçonnerie et enduit,P2,4,machine,Camion,1.0
+P2B-T02,Maçonnerie et enduit,P2,5,machine,Camion,1.0
+P2B-T02,Maçonnerie et enduit,P2,2,machine,Bétonnière,1.0
+P2B-T02,Maçonnerie et enduit,P2,3,machine,Bétonnière,1.0
+P2B-T02,Maçonnerie et enduit,P2,4,machine,Bétonnière,1.0
+P2B-T02,Maçonnerie et enduit,P2,5,machine,Bétonnière,1.0
+P2B-T02,Maçonnerie et enduit,P2,2,machine,Citerne,1.0
+P2B-T02,Maçonnerie et enduit,P2,3,machine,Citerne,1.0
+P2B-T02,Maçonnerie et enduit,P2,4,machine,Citerne,1.0
+P2B-T02,Maçonnerie et enduit,P2,5,machine,Citerne,1.0
+P2B-T02,Maçonnerie et enduit,P2,2,machine,Dumpper,2.0
+P2B-T02,Maçonnerie et enduit,P2,3,machine,Dumpper,2.0
+P2B-T02,Maçonnerie et enduit,P2,4,machine,Dumpper,2.0
+P2B-T02,Maçonnerie et enduit,P2,5,machine,Dumpper,2.0
+P2B-T02,Maçonnerie et enduit,P2,2,machine,Outils divers,1.0
+P2B-T02,Maçonnerie et enduit,P2,3,machine,Outils divers,1.0
+P2B-T02,Maçonnerie et enduit,P2,4,machine,Outils divers,1.0
+P2B-T02,Maçonnerie et enduit,P2,5,machine,Outils divers,1.0
+P2B-T02,Maçonnerie et enduit,P2,2,material,Ciment (sac),400.0
+P2B-T02,Maçonnerie et enduit,P2,3,material,Ciment (sac),400.0
+P2B-T02,Maçonnerie et enduit,P2,4,material,Ciment (sac),400.0
+P2B-T02,Maçonnerie et enduit,P2,5,material,Ciment (sac),400.0
+P2B-T02,Maçonnerie et enduit,P2,2,material,Briques (u),15000.0
+P2B-T02,Maçonnerie et enduit,P2,3,material,Briques (u),15000.0
+P2B-T02,Maçonnerie et enduit,P2,4,material,Briques (u),15000.0
+P2B-T02,Maçonnerie et enduit,P2,5,material,Briques (u),15000.0
+P2B-T02,Maçonnerie et enduit,P2,2,material,Sable (m³),120.0
+P2B-T02,Maçonnerie et enduit,P2,3,material,Sable (m³),120.0
+P2B-T02,Maçonnerie et enduit,P2,4,material,Sable (m³),120.0
+P2B-T02,Maçonnerie et enduit,P2,5,material,Sable (m³),120.0
+P2B-T02,Maçonnerie et enduit,P2,2,material,Eau (m³),30.0
+P2B-T02,Maçonnerie et enduit,P2,3,material,Eau (m³),30.0
+P2B-T02,Maçonnerie et enduit,P2,4,material,Eau (m³),30.0
+P2B-T02,Maçonnerie et enduit,P2,5,material,Eau (m³),30.0
+P2B-T03,Revetement,P2,3,human,Chef de travaux,1.0
+P2B-T03,Revetement,P2,4,human,Chef de travaux,1.0
+P2B-T03,Revetement,P2,5,human,Chef de travaux,1.0
+P2B-T03,Revetement,P2,3,human,Chef de projet,1.0
+P2B-T03,Revetement,P2,4,human,Chef de projet,1.0
+P2B-T03,Revetement,P2,5,human,Chef de projet,1.0
+P2B-T03,Revetement,P2,3,human,Chef de chantier,1.0
+P2B-T03,Revetement,P2,4,human,Chef de chantier,1.0
+P2B-T03,Revetement,P2,5,human,Chef de chantier,1.0
+P2B-T03,Revetement,P2,3,human,Chauffeurs,1.0
+P2B-T03,Revetement,P2,4,human,Chauffeurs,1.0
+P2B-T03,Revetement,P2,5,human,Chauffeurs,1.0
+P2B-T03,Revetement,P2,3,human,Maçon,1.0
+P2B-T03,Revetement,P2,4,human,Maçon,1.0
+P2B-T03,Revetement,P2,5,human,Maçon,1.0
+P2B-T03,Revetement,P2,3,human,Manœuvre,1.0
+P2B-T03,Revetement,P2,4,human,Manœuvre,1.0
+P2B-T03,Revetement,P2,5,human,Manœuvre,1.0
+P2B-T03,Revetement,P2,3,machine,Camion,1.0
+P2B-T03,Revetement,P2,4,machine,Camion,1.0
+P2B-T03,Revetement,P2,5,machine,Camion,1.0
+P2B-T03,Revetement,P2,3,machine,Bétonnière,1.0
+P2B-T03,Revetement,P2,4,machine,Bétonnière,1.0
+P2B-T03,Revetement,P2,5,machine,Bétonnière,1.0
+P2B-T03,Revetement,P2,3,machine,Citerne,1.0
+P2B-T03,Revetement,P2,4,machine,Citerne,1.0
+P2B-T03,Revetement,P2,5,machine,Citerne,1.0
+P2B-T03,Revetement,P2,3,machine,Dumpper,2.0
+P2B-T03,Revetement,P2,4,machine,Dumpper,2.0
+P2B-T03,Revetement,P2,5,machine,Dumpper,2.0
+P2B-T03,Revetement,P2,3,machine,Outils divers,1.0
+P2B-T03,Revetement,P2,4,machine,Outils divers,1.0
+P2B-T03,Revetement,P2,5,machine,Outils divers,1.0
+P2B-T03,Revetement,P2,3,material,Ciment (sac),200.0
+P2B-T03,Revetement,P2,4,material,Ciment (sac),200.0
+P2B-T03,Revetement,P2,5,material,Ciment (sac),200.0
+P2B-T03,Revetement,P2,3,material,Sable (m³),60.0
+P2B-T03,Revetement,P2,4,material,Sable (m³),60.0
+P2B-T03,Revetement,P2,5,material,Sable (m³),60.0
+P2B-T03,Revetement,P2,3,material,Eau (m³),20.0
+P2B-T03,Revetement,P2,4,material,Eau (m³),20.0
+P2B-T03,Revetement,P2,5,material,Eau (m³),20.0
+P2B-T03,Revetement,P2,3,material,Plinthe (ml),400.0
+P2B-T03,Revetement,P2,4,material,Plinthe (ml),400.0
+P2B-T03,Revetement,P2,5,material,Plinthe (ml),400.0
+P2B-T03,Revetement,P2,3,material,Carrelage (m²),900.0
+P2B-T03,Revetement,P2,4,material,Carrelage (m²),900.0
+P2B-T03,Revetement,P2,5,material,Carrelage (m²),900.0
+P2B-T03,Revetement,P2,3,material,Faux plafond (m²),600.0
+P2B-T03,Revetement,P2,4,material,Faux plafond (m²),600.0
+P2B-T03,Revetement,P2,5,material,Faux plafond (m²),600.0
+P2B-T03,Revetement,P2,3,material,Plâtre (kg),800.0
+P2B-T03,Revetement,P2,4,material,Plâtre (kg),800.0
+P2B-T03,Revetement,P2,5,material,Plâtre (kg),800.0
+P2B-T04,Lot peinture,P2,4,human,Chef de travaux,1.0
+P2B-T04,Lot peinture,P2,5,human,Chef de travaux,1.0
+P2B-T04,Lot peinture,P2,6,human,Chef de travaux,1.0
+P2B-T04,Lot peinture,P2,7,human,Chef de travaux,1.0
+P2B-T04,Lot peinture,P2,4,human,Chef de projet,1.0
+P2B-T04,Lot peinture,P2,5,human,Chef de projet,1.0
+P2B-T04,Lot peinture,P2,6,human,Chef de projet,1.0
+P2B-T04,Lot peinture,P2,7,human,Chef de projet,1.0
+P2B-T04,Lot peinture,P2,4,human,Chef de chantier,1.0
+P2B-T04,Lot peinture,P2,5,human,Chef de chantier,1.0
+P2B-T04,Lot peinture,P2,6,human,Chef de chantier,1.0
+P2B-T04,Lot peinture,P2,7,human,Chef de chantier,1.0
+P2B-T04,Lot peinture,P2,4,human,Chauffeurs,1.0
+P2B-T04,Lot peinture,P2,5,human,Chauffeurs,1.0
+P2B-T04,Lot peinture,P2,6,human,Chauffeurs,1.0
+P2B-T04,Lot peinture,P2,7,human,Chauffeurs,1.0
+P2B-T04,Lot peinture,P2,4,human,Peintre,1.0
+P2B-T04,Lot peinture,P2,5,human,Peintre,1.0
+P2B-T04,Lot peinture,P2,6,human,Peintre,1.0
+P2B-T04,Lot peinture,P2,7,human,Peintre,1.0
+P2B-T04,Lot peinture,P2,4,human,Manœuvre,1.0
+P2B-T04,Lot peinture,P2,5,human,Manœuvre,1.0
+P2B-T04,Lot peinture,P2,6,human,Manœuvre,1.0
+P2B-T04,Lot peinture,P2,7,human,Manœuvre,1.0
+P2B-T04,Lot peinture,P2,4,machine,Camion,1.0
+P2B-T04,Lot peinture,P2,5,machine,Camion,1.0
+P2B-T04,Lot peinture,P2,6,machine,Camion,1.0
+P2B-T04,Lot peinture,P2,7,machine,Camion,1.0
+P2B-T04,Lot peinture,P2,4,machine,Outils peinture,1.0
+P2B-T04,Lot peinture,P2,5,machine,Outils peinture,1.0
+P2B-T04,Lot peinture,P2,6,machine,Outils peinture,1.0
+P2B-T04,Lot peinture,P2,7,machine,Outils peinture,1.0
+P2B-T04,Lot peinture,P2,4,material,Peinture vinyle et laque (L),800.0
+P2B-T04,Lot peinture,P2,5,material,Peinture vinyle et laque (L),800.0
+P2B-T04,Lot peinture,P2,6,material,Peinture vinyle et laque (L),800.0
+P2B-T04,Lot peinture,P2,7,material,Peinture vinyle et laque (L),800.0
+P2B-T04,Lot peinture,P2,4,material,Enduit (kg),1500.0
+P2B-T04,Lot peinture,P2,5,material,Enduit (kg),1500.0
+P2B-T04,Lot peinture,P2,6,material,Enduit (kg),1500.0
+P2B-T04,Lot peinture,P2,7,material,Enduit (kg),1500.0
+P2B-T05,Ménuiserie,P2,4,human,Chef de travaux,1.0
+P2B-T05,Ménuiserie,P2,5,human,Chef de travaux,1.0
+P2B-T05,Ménuiserie,P2,4,human,Chef de projet,1.0
+P2B-T05,Ménuiserie,P2,5,human,Chef de projet,1.0
+P2B-T05,Ménuiserie,P2,4,human,Chef de chantier,1.0
+P2B-T05,Ménuiserie,P2,5,human,Chef de chantier,1.0
+P2B-T05,Ménuiserie,P2,4,human,Chauffeurs,1.0
+P2B-T05,Ménuiserie,P2,5,human,Chauffeurs,1.0
+P2B-T05,Ménuiserie,P2,4,human,Menuisier,1.0
+P2B-T05,Ménuiserie,P2,5,human,Menuisier,1.0
+P2B-T05,Ménuiserie,P2,4,human,Manœuvre,1.0
+P2B-T05,Ménuiserie,P2,5,human,Manœuvre,1.0
+P2B-T05,Ménuiserie,P2,4,machine,Camion,1.0
+P2B-T05,Ménuiserie,P2,5,machine,Camion,1.0
+P2B-T05,Ménuiserie,P2,4,machine,Outils de menuiserie,1.0
+P2B-T05,Ménuiserie,P2,5,machine,Outils de menuiserie,1.0
+P2B-T05,Ménuiserie,P2,4,material,Portes (u),180.0
+P2B-T05,Ménuiserie,P2,5,material,Portes (u),180.0
+P2B-T05,Ménuiserie,P2,4,material,Fenêtres (u),140.0
+P2B-T05,Ménuiserie,P2,5,material,Fenêtres (u),140.0
+P2B-T05,Ménuiserie,P2,4,material,Châssis (u),60.0
+P2B-T05,Ménuiserie,P2,5,material,Châssis (u),60.0
+P2B-T05,Ménuiserie,P2,4,material,Accessoires bois et aluminium (forfait),1.0
+P2B-T05,Ménuiserie,P2,5,material,Accessoires bois et aluminium (forfait),1.0
+P2B-T06,Appareillage santaire,P2,5,human,Chef de travaux,1.0
+P2B-T06,Appareillage santaire,P2,6,human,Chef de travaux,1.0
+P2B-T06,Appareillage santaire,P2,7,human,Chef de travaux,1.0
+P2B-T06,Appareillage santaire,P2,5,human,Chef de projet,1.0
+P2B-T06,Appareillage santaire,P2,6,human,Chef de projet,1.0
+P2B-T06,Appareillage santaire,P2,7,human,Chef de projet,1.0
+P2B-T06,Appareillage santaire,P2,5,human,Chef de chantier,1.0
+P2B-T06,Appareillage santaire,P2,6,human,Chef de chantier,1.0
+P2B-T06,Appareillage santaire,P2,7,human,Chef de chantier,1.0
+P2B-T06,Appareillage santaire,P2,5,human,Chauffeurs,1.0
+P2B-T06,Appareillage santaire,P2,6,human,Chauffeurs,1.0
+P2B-T06,Appareillage santaire,P2,7,human,Chauffeurs,1.0
+P2B-T06,Appareillage santaire,P2,5,human,Plombier,1.0
+P2B-T06,Appareillage santaire,P2,6,human,Plombier,1.0
+P2B-T06,Appareillage santaire,P2,7,human,Plombier,1.0
+P2B-T06,Appareillage santaire,P2,5,human,Manœuvre,1.0
+P2B-T06,Appareillage santaire,P2,6,human,Manœuvre,1.0
+P2B-T06,Appareillage santaire,P2,7,human,Manœuvre,1.0
+P2B-T06,Appareillage santaire,P2,5,machine,Camion,1.0
+P2B-T06,Appareillage santaire,P2,6,machine,Camion,1.0
+P2B-T06,Appareillage santaire,P2,7,machine,Camion,1.0
+P2B-T06,Appareillage santaire,P2,5,machine,Outils divers et plomberie,1.0
+P2B-T06,Appareillage santaire,P2,6,machine,Outils divers et plomberie,1.0
+P2B-T06,Appareillage santaire,P2,7,machine,Outils divers et plomberie,1.0
+P2B-T06,Appareillage santaire,P2,5,material,WC anglais (u),20.0
+P2B-T06,Appareillage santaire,P2,6,material,WC anglais (u),20.0
+P2B-T06,Appareillage santaire,P2,7,material,WC anglais (u),20.0
+P2B-T06,Appareillage santaire,P2,5,material,WC turc (u),20.0
+P2B-T06,Appareillage santaire,P2,6,material,WC turc (u),20.0
+P2B-T06,Appareillage santaire,P2,7,material,WC turc (u),20.0
+P2B-T06,Appareillage santaire,P2,5,material,Lavabo (u),40.0
+P2B-T06,Appareillage santaire,P2,6,material,Lavabo (u),40.0
+P2B-T06,Appareillage santaire,P2,7,material,Lavabo (u),40.0
+P2B-T06,Appareillage santaire,P2,5,material,Robinets (u),120.0
+P2B-T06,Appareillage santaire,P2,6,material,Robinets (u),120.0
+P2B-T06,Appareillage santaire,P2,7,material,Robinets (u),120.0
+P2B-T06,Appareillage santaire,P2,5,material,Tuyauterie (m),1200.0
+P2B-T06,Appareillage santaire,P2,6,material,Tuyauterie (m),1200.0
+P2B-T06,Appareillage santaire,P2,7,material,Tuyauterie (m),1200.0
+P2B-T07,Evacuation EU-EV-EP,P2,5,human,Chef de travaux,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,6,human,Chef de travaux,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,7,human,Chef de travaux,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,5,human,Chef de projet,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,6,human,Chef de projet,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,7,human,Chef de projet,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,5,human,Chef de chantier,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,6,human,Chef de chantier,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,7,human,Chef de chantier,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,5,human,Chauffeurs,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,6,human,Chauffeurs,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,7,human,Chauffeurs,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,5,human,Plombier,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,6,human,Plombier,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,7,human,Plombier,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,5,human,Manœuvre,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,6,human,Manœuvre,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,7,human,Manœuvre,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,5,machine,Camion,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,6,machine,Camion,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,7,machine,Camion,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,5,machine,Chargeur,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,6,machine,Chargeur,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,7,machine,Chargeur,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,5,machine,Dumpper,2.0
+P2B-T07,Evacuation EU-EV-EP,P2,6,machine,Dumpper,2.0
+P2B-T07,Evacuation EU-EV-EP,P2,7,machine,Dumpper,2.0
+P2B-T07,Evacuation EU-EV-EP,P2,5,machine,Outils divers et plomberie,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,6,machine,Outils divers et plomberie,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,7,machine,Outils divers et plomberie,1.0
+P2B-T07,Evacuation EU-EV-EP,P2,5,material,Tuyauterie (m),800.0
+P2B-T07,Evacuation EU-EV-EP,P2,6,material,Tuyauterie (m),800.0
+P2B-T07,Evacuation EU-EV-EP,P2,7,material,Tuyauterie (m),800.0
+P2B-T08,Anti Incendie,P2,5,human,Chef de travaux,1.0
+P2B-T08,Anti Incendie,P2,6,human,Chef de travaux,1.0
+P2B-T08,Anti Incendie,P2,7,human,Chef de travaux,1.0
+P2B-T08,Anti Incendie,P2,5,human,Chef de projet,1.0
+P2B-T08,Anti Incendie,P2,6,human,Chef de projet,1.0
+P2B-T08,Anti Incendie,P2,7,human,Chef de projet,1.0
+P2B-T08,Anti Incendie,P2,5,human,Chef de chantier,1.0
+P2B-T08,Anti Incendie,P2,6,human,Chef de chantier,1.0
+P2B-T08,Anti Incendie,P2,7,human,Chef de chantier,1.0
+P2B-T08,Anti Incendie,P2,5,human,Chauffeurs,1.0
+P2B-T08,Anti Incendie,P2,6,human,Chauffeurs,1.0
+P2B-T08,Anti Incendie,P2,7,human,Chauffeurs,1.0
+P2B-T08,Anti Incendie,P2,5,human,Plombier,1.0
+P2B-T08,Anti Incendie,P2,6,human,Plombier,1.0
+P2B-T08,Anti Incendie,P2,7,human,Plombier,1.0
+P2B-T08,Anti Incendie,P2,5,human,Manœuvre,1.0
+P2B-T08,Anti Incendie,P2,6,human,Manœuvre,1.0
+P2B-T08,Anti Incendie,P2,7,human,Manœuvre,1.0
+P2B-T08,Anti Incendie,P2,5,machine,Camion,1.0
+P2B-T08,Anti Incendie,P2,6,machine,Camion,1.0
+P2B-T08,Anti Incendie,P2,7,machine,Camion,1.0
+P2B-T08,Anti Incendie,P2,5,machine,Outils divers et plomberie,1.0
+P2B-T08,Anti Incendie,P2,6,machine,Outils divers et plomberie,1.0
+P2B-T08,Anti Incendie,P2,7,machine,Outils divers et plomberie,1.0
+P2B-T08,Anti Incendie,P2,5,material,RIA (u),10.0
+P2B-T08,Anti Incendie,P2,6,material,RIA (u),10.0
+P2B-T08,Anti Incendie,P2,7,material,RIA (u),10.0
+P2B-T08,Anti Incendie,P2,5,material,Tuyauterie incendie (m),300.0
+P2B-T08,Anti Incendie,P2,6,material,Tuyauterie incendie (m),300.0
+P2B-T08,Anti Incendie,P2,7,material,Tuyauterie incendie (m),300.0
+P2B-T08,Anti Incendie,P2,5,material,Vannes (u),12.0
+P2B-T08,Anti Incendie,P2,6,material,Vannes (u),12.0
+P2B-T08,Anti Incendie,P2,7,material,Vannes (u),12.0
+P2B-T09,ELECTRICITE,P2,3,human,Chef de travaux,1.0
+P2B-T09,ELECTRICITE,P2,4,human,Chef de travaux,1.0
+P2B-T09,ELECTRICITE,P2,5,human,Chef de travaux,1.0
+P2B-T09,ELECTRICITE,P2,6,human,Chef de travaux,1.0
+P2B-T09,ELECTRICITE,P2,3,human,Chef de projet,1.0
+P2B-T09,ELECTRICITE,P2,4,human,Chef de projet,1.0
+P2B-T09,ELECTRICITE,P2,5,human,Chef de projet,1.0
+P2B-T09,ELECTRICITE,P2,6,human,Chef de projet,1.0
+P2B-T09,ELECTRICITE,P2,3,human,Chef de chantier,1.0
+P2B-T09,ELECTRICITE,P2,4,human,Chef de chantier,1.0
+P2B-T09,ELECTRICITE,P2,5,human,Chef de chantier,1.0
+P2B-T09,ELECTRICITE,P2,6,human,Chef de chantier,1.0
+P2B-T09,ELECTRICITE,P2,3,human,Chauffeurs,1.0
+P2B-T09,ELECTRICITE,P2,4,human,Chauffeurs,1.0
+P2B-T09,ELECTRICITE,P2,5,human,Chauffeurs,1.0
+P2B-T09,ELECTRICITE,P2,6,human,Chauffeurs,1.0
+P2B-T09,ELECTRICITE,P2,3,human,Électricien,1.0
+P2B-T09,ELECTRICITE,P2,4,human,Électricien,1.0
+P2B-T09,ELECTRICITE,P2,5,human,Électricien,1.0
+P2B-T09,ELECTRICITE,P2,6,human,Électricien,1.0
+P2B-T09,ELECTRICITE,P2,3,human,Manœuvre,1.0
+P2B-T09,ELECTRICITE,P2,4,human,Manœuvre,1.0
+P2B-T09,ELECTRICITE,P2,5,human,Manœuvre,1.0
+P2B-T09,ELECTRICITE,P2,6,human,Manœuvre,1.0
+P2B-T09,ELECTRICITE,P2,3,machine,Camion,1.0
+P2B-T09,ELECTRICITE,P2,4,machine,Camion,1.0
+P2B-T09,ELECTRICITE,P2,5,machine,Camion,1.0
+P2B-T09,ELECTRICITE,P2,6,machine,Camion,1.0
+P2B-T09,ELECTRICITE,P2,3,machine,Outils d'électricité,1.0
+P2B-T09,ELECTRICITE,P2,4,machine,Outils d'électricité,1.0
+P2B-T09,ELECTRICITE,P2,5,machine,Outils d'électricité,1.0
+P2B-T09,ELECTRICITE,P2,6,machine,Outils d'électricité,1.0
+P2B-T09,ELECTRICITE,P2,3,material,Lampe (u),100.0
+P2B-T09,ELECTRICITE,P2,4,material,Lampe (u),100.0
+P2B-T09,ELECTRICITE,P2,5,material,Lampe (u),100.0
+P2B-T09,ELECTRICITE,P2,6,material,Lampe (u),100.0
+P2B-T09,ELECTRICITE,P2,3,material,Néon (u),50.0
+P2B-T09,ELECTRICITE,P2,4,material,Néon (u),50.0
+P2B-T09,ELECTRICITE,P2,5,material,Néon (u),50.0
+P2B-T09,ELECTRICITE,P2,6,material,Néon (u),50.0
+P2B-T09,ELECTRICITE,P2,3,material,Prise + interrupteur (u),200.0
+P2B-T09,ELECTRICITE,P2,4,material,Prise + interrupteur (u),200.0
+P2B-T09,ELECTRICITE,P2,5,material,Prise + interrupteur (u),200.0
+P2B-T09,ELECTRICITE,P2,6,material,Prise + interrupteur (u),200.0
+P2B-T09,ELECTRICITE,P2,3,material,Quincaillerie électricité (forfait),1.0
+P2B-T09,ELECTRICITE,P2,4,material,Quincaillerie électricité (forfait),1.0
+P2B-T09,ELECTRICITE,P2,5,material,Quincaillerie électricité (forfait),1.0
+P2B-T09,ELECTRICITE,P2,6,material,Quincaillerie électricité (forfait),1.0
+P3-T01,Lot Terrassement,P3,1,material,divers materiel ,1.0
+P3-T01,Lot Terrassement,P3,2,material,divers materiel ,1.0
+P3-T01,Lot Terrassement,P3,1,machine,Pelle excavatrice,2.0
+P3-T01,Lot Terrassement,P3,2,machine,Pelle excavatrice,2.0
+P3-T01,Lot Terrassement,P3,1,machine,Chargeur,1.0
+P3-T01,Lot Terrassement,P3,2,machine,Chargeur,1.0
+P3-T01,Lot Terrassement,P3,1,machine,Camion,1.0
+P3-T01,Lot Terrassement,P3,2,machine,Camion,1.0
+P3-T01,Lot Terrassement,P3,1,machine,Bulldozer,1.0
+P3-T01,Lot Terrassement,P3,2,machine,Bulldozer,1.0
+P3-T01,Lot Terrassement,P3,1,machine,Camion toupie,1.0
+P3-T01,Lot Terrassement,P3,2,machine,Camion toupie,1.0
+P3-T01,Lot Terrassement,P3,1,machine,Pompe à béton,1.0
+P3-T01,Lot Terrassement,P3,2,machine,Pompe à béton,1.0
+P3-T01,Lot Terrassement,P3,1,human,Chef de projet,1.0
+P3-T01,Lot Terrassement,P3,2,human,Chef de projet,1.0
+P3-T01,Lot Terrassement,P3,1,human,Topographe ,1.0
+P3-T01,Lot Terrassement,P3,2,human,Topographe ,1.0
+P3-T01,Lot Terrassement,P3,1,human,Chef d'atelier,1.0
+P3-T01,Lot Terrassement,P3,2,human,Chef d'atelier,1.0
+P3-T01,Lot Terrassement,P3,1,human,Conducteur d'engins ,1.0
+P3-T01,Lot Terrassement,P3,2,human,Conducteur d'engins ,1.0
+P3-T01,Lot Terrassement,P3,1,human,Ouvriers,2.0
+P3-T01,Lot Terrassement,P3,2,human,Ouvriers,2.0
+P3-T02,Lot infrastructure,P3,1,material,divers materiel ,1.0
+P3-T02,Lot infrastructure,P3,2,material,divers materiel ,1.0
+P3-T02,Lot infrastructure,P3,1,machine,Pelle excavatrice,2.0
+P3-T02,Lot infrastructure,P3,2,machine,Pelle excavatrice,2.0
+P3-T02,Lot infrastructure,P3,1,machine,Chargeur,1.0
+P3-T02,Lot infrastructure,P3,2,machine,Chargeur,1.0
+P3-T02,Lot infrastructure,P3,1,machine,Camion,1.0
+P3-T02,Lot infrastructure,P3,2,machine,Camion,1.0
+P3-T02,Lot infrastructure,P3,1,machine,Bulldozer,1.0
+P3-T02,Lot infrastructure,P3,2,machine,Bulldozer,1.0
+P3-T02,Lot infrastructure,P3,1,machine,Camion toupie,1.0
+P3-T02,Lot infrastructure,P3,2,machine,Camion toupie,1.0
+P3-T02,Lot infrastructure,P3,1,machine,Pompe à béton,1.0
+P3-T02,Lot infrastructure,P3,2,machine,Pompe à béton,1.0
+P3-T02,Lot infrastructure,P3,1,human,Chef de projet,1.0
+P3-T02,Lot infrastructure,P3,2,human,Chef de projet,1.0
+P3-T02,Lot infrastructure,P3,1,human,Topographe ,1.0
+P3-T02,Lot infrastructure,P3,2,human,Topographe ,1.0
+P3-T02,Lot infrastructure,P3,1,human,Chef d'atelier,1.0
+P3-T02,Lot infrastructure,P3,2,human,Chef d'atelier,1.0
+P3-T02,Lot infrastructure,P3,1,human,Conducteur d'engins ,1.0
+P3-T02,Lot infrastructure,P3,2,human,Conducteur d'engins ,1.0
+P3-T02,Lot infrastructure,P3,1,human,Ouvriers,3.0
+P3-T02,Lot infrastructure,P3,2,human,Ouvriers,3.0
+P3-T02,Lot infrastructure,P3,1,human,Maçons en béton,1.0
+P3-T02,Lot infrastructure,P3,2,human,Maçons en béton,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,2,material,divers materiel ,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,3,material,divers materiel ,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,4,material,divers materiel ,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,2,machine,Camion toupie,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,3,machine,Camion toupie,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,4,machine,Camion toupie,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,2,machine,Camion,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,3,machine,Camion,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,4,machine,Camion,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,2,machine,Pompe à béton,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,3,machine,Pompe à béton,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,4,machine,Pompe à béton,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,2,machine,Grue fixe,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,3,machine,Grue fixe,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,4,machine,Grue fixe,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,2,machine,Chariot télescopique,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,3,machine,Chariot télescopique,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,4,machine,Chariot télescopique,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,2,human,Chef de projet,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,3,human,Chef de projet,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,4,human,Chef de projet,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,2,human,Topographe ,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,3,human,Topographe ,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,4,human,Topographe ,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,2,human,Chef d'atelier,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,3,human,Chef d'atelier,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,4,human,Chef d'atelier,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,2,human,Conducteur d'engins ,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,3,human,Conducteur d'engins ,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,4,human,Conducteur d'engins ,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,2,human,Ouvriers,3.0
+P3-T03,LOT SUPERSTRUCTURE,P3,3,human,Ouvriers,3.0
+P3-T03,LOT SUPERSTRUCTURE,P3,4,human,Ouvriers,3.0
+P3-T03,LOT SUPERSTRUCTURE,P3,2,human,Maçons en béton,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,3,human,Maçons en béton,1.0
+P3-T03,LOT SUPERSTRUCTURE,P3,4,human,Maçons en béton,1.0
+P3-T04,LOT ETANCHIETE,P3,6,material,divers materiel ,1.0
+P3-T04,LOT ETANCHIETE,P3,7,material,divers materiel ,1.0
+P3-T04,LOT ETANCHIETE,P3,6,material,Fournitures d'étanchéité,1.0
+P3-T04,LOT ETANCHIETE,P3,7,material,Fournitures d'étanchéité,1.0
+P3-T04,LOT ETANCHIETE,P3,6,machine,Grue fixe,1.0
+P3-T04,LOT ETANCHIETE,P3,7,machine,Grue fixe,1.0
+P3-T04,LOT ETANCHIETE,P3,6,machine,Chariot télescopique,1.0
+P3-T04,LOT ETANCHIETE,P3,7,machine,Chariot télescopique,1.0
+P3-T04,LOT ETANCHIETE,P3,6,machine,Camion,1.0
+P3-T04,LOT ETANCHIETE,P3,7,machine,Camion,1.0
+P3-T04,LOT ETANCHIETE,P3,6,human,Chef de projet,1.0
+P3-T04,LOT ETANCHIETE,P3,7,human,Chef de projet,1.0
+P3-T04,LOT ETANCHIETE,P3,6,human,Ouvriers étanchéité,3.0
+P3-T04,LOT ETANCHIETE,P3,7,human,Ouvriers étanchéité,3.0
+P3-T04,LOT ETANCHIETE,P3,6,human,Chef d'atelier,1.0
+P3-T04,LOT ETANCHIETE,P3,7,human,Chef d'atelier,1.0
+P3-T04,LOT ETANCHIETE,P3,6,human,Ouvriers,2.0
+P3-T04,LOT ETANCHIETE,P3,7,human,Ouvriers,2.0
+P3-T05,LOT MAÇONNERIE,P3,3,material,divers materiel ,1.0
+P3-T05,LOT MAÇONNERIE,P3,4,material,divers materiel ,1.0
+P3-T05,LOT MAÇONNERIE,P3,5,material,divers materiel ,1.0
+P3-T05,LOT MAÇONNERIE,P3,6,material,divers materiel ,1.0
+P3-T05,LOT MAÇONNERIE,P3,3,machine,Grue fixe,1.0
+P3-T05,LOT MAÇONNERIE,P3,4,machine,Grue fixe,1.0
+P3-T05,LOT MAÇONNERIE,P3,5,machine,Grue fixe,1.0
+P3-T05,LOT MAÇONNERIE,P3,6,machine,Grue fixe,1.0
+P3-T05,LOT MAÇONNERIE,P3,3,machine,Chariot télescopique,1.0
+P3-T05,LOT MAÇONNERIE,P3,4,machine,Chariot télescopique,1.0
+P3-T05,LOT MAÇONNERIE,P3,5,machine,Chariot télescopique,1.0
+P3-T05,LOT MAÇONNERIE,P3,6,machine,Chariot télescopique,1.0
+P3-T05,LOT MAÇONNERIE,P3,3,machine,Camion,1.0
+P3-T05,LOT MAÇONNERIE,P3,4,machine,Camion,1.0
+P3-T05,LOT MAÇONNERIE,P3,5,machine,Camion,1.0
+P3-T05,LOT MAÇONNERIE,P3,6,machine,Camion,1.0
+P3-T05,LOT MAÇONNERIE,P3,3,human,Chef de projet,1.0
+P3-T05,LOT MAÇONNERIE,P3,4,human,Chef de projet,1.0
+P3-T05,LOT MAÇONNERIE,P3,5,human,Chef de projet,1.0
+P3-T05,LOT MAÇONNERIE,P3,6,human,Chef de projet,1.0
+P3-T05,LOT MAÇONNERIE,P3,3,human,Chef d'atelier,1.0
+P3-T05,LOT MAÇONNERIE,P3,4,human,Chef d'atelier,1.0
+P3-T05,LOT MAÇONNERIE,P3,5,human,Chef d'atelier,1.0
+P3-T05,LOT MAÇONNERIE,P3,6,human,Chef d'atelier,1.0
+P3-T05,LOT MAÇONNERIE,P3,3,human,Conducteur d'engins ,1.0
+P3-T05,LOT MAÇONNERIE,P3,4,human,Conducteur d'engins ,1.0
+P3-T05,LOT MAÇONNERIE,P3,5,human,Conducteur d'engins ,1.0
+P3-T05,LOT MAÇONNERIE,P3,6,human,Conducteur d'engins ,1.0
+P3-T05,LOT MAÇONNERIE,P3,3,human,Ouvriers,3.0
+P3-T05,LOT MAÇONNERIE,P3,4,human,Ouvriers,3.0
+P3-T05,LOT MAÇONNERIE,P3,5,human,Ouvriers,3.0
+P3-T05,LOT MAÇONNERIE,P3,6,human,Ouvriers,3.0
+P3-T05,LOT MAÇONNERIE,P3,3,human,Maçons en béton,1.0
+P3-T05,LOT MAÇONNERIE,P3,4,human,Maçons en béton,1.0
+P3-T05,LOT MAÇONNERIE,P3,5,human,Maçons en béton,1.0
+P3-T05,LOT MAÇONNERIE,P3,6,human,Maçons en béton,1.0
+P3-T06, LOT ENDUITS,P3,4,material,divers materiel ,1.0
+P3-T06, LOT ENDUITS,P3,5,material,divers materiel ,1.0
+P3-T06, LOT ENDUITS,P3,6,material,divers materiel ,1.0
+P3-T06, LOT ENDUITS,P3,4,machine,Grue fixe,1.0
+P3-T06, LOT ENDUITS,P3,5,machine,Grue fixe,1.0
+P3-T06, LOT ENDUITS,P3,6,machine,Grue fixe,1.0
+P3-T06, LOT ENDUITS,P3,4,machine,Chariot télescopique,1.0
+P3-T06, LOT ENDUITS,P3,5,machine,Chariot télescopique,1.0
+P3-T06, LOT ENDUITS,P3,6,machine,Chariot télescopique,1.0
+P3-T06, LOT ENDUITS,P3,4,machine,Camion,1.0
+P3-T06, LOT ENDUITS,P3,5,machine,Camion,1.0
+P3-T06, LOT ENDUITS,P3,6,machine,Camion,1.0
+P3-T06, LOT ENDUITS,P3,4,human,Chef de projet,1.0
+P3-T06, LOT ENDUITS,P3,5,human,Chef de projet,1.0
+P3-T06, LOT ENDUITS,P3,6,human,Chef de projet,1.0
+P3-T06, LOT ENDUITS,P3,4,human,Chef d'atelier,1.0
+P3-T06, LOT ENDUITS,P3,5,human,Chef d'atelier,1.0
+P3-T06, LOT ENDUITS,P3,6,human,Chef d'atelier,1.0
+P3-T06, LOT ENDUITS,P3,4,human,Conducteur d'engins ,1.0
+P3-T06, LOT ENDUITS,P3,5,human,Conducteur d'engins ,1.0
+P3-T06, LOT ENDUITS,P3,6,human,Conducteur d'engins ,1.0
+P3-T06, LOT ENDUITS,P3,4,human,Ouvriers,2.0
+P3-T06, LOT ENDUITS,P3,5,human,Ouvriers,2.0
+P3-T06, LOT ENDUITS,P3,6,human,Ouvriers,2.0
+P3-T06, LOT ENDUITS,P3,4,human,Maçons en béton,1.0
+P3-T06, LOT ENDUITS,P3,5,human,Maçons en béton,1.0
+P3-T06, LOT ENDUITS,P3,6,human,Maçons en béton,1.0
+P3-T07,LOT REVETEMENTS,P3,4,material,divers materiel ,1.0
+P3-T07,LOT REVETEMENTS,P3,5,material,divers materiel ,1.0
+P3-T07,LOT REVETEMENTS,P3,6,material,divers materiel ,1.0
+P3-T07,LOT REVETEMENTS,P3,7,material,divers materiel ,1.0
+P3-T07,LOT REVETEMENTS,P3,4,machine,Grue fixe,1.0
+P3-T07,LOT REVETEMENTS,P3,5,machine,Grue fixe,1.0
+P3-T07,LOT REVETEMENTS,P3,6,machine,Grue fixe,1.0
+P3-T07,LOT REVETEMENTS,P3,7,machine,Grue fixe,1.0
+P3-T07,LOT REVETEMENTS,P3,4,machine,Chariot télescopique,1.0
+P3-T07,LOT REVETEMENTS,P3,5,machine,Chariot télescopique,1.0
+P3-T07,LOT REVETEMENTS,P3,6,machine,Chariot télescopique,1.0
+P3-T07,LOT REVETEMENTS,P3,7,machine,Chariot télescopique,1.0
+P3-T07,LOT REVETEMENTS,P3,4,machine,Camion,1.0
+P3-T07,LOT REVETEMENTS,P3,5,machine,Camion,1.0
+P3-T07,LOT REVETEMENTS,P3,6,machine,Camion,1.0
+P3-T07,LOT REVETEMENTS,P3,7,machine,Camion,1.0
+P3-T07,LOT REVETEMENTS,P3,4,human,Chef de projet,1.0
+P3-T07,LOT REVETEMENTS,P3,5,human,Chef de projet,1.0
+P3-T07,LOT REVETEMENTS,P3,6,human,Chef de projet,1.0
+P3-T07,LOT REVETEMENTS,P3,7,human,Chef de projet,1.0
+P3-T07,LOT REVETEMENTS,P3,4,human,Chef d'atelier,1.0
+P3-T07,LOT REVETEMENTS,P3,5,human,Chef d'atelier,1.0
+P3-T07,LOT REVETEMENTS,P3,6,human,Chef d'atelier,1.0
+P3-T07,LOT REVETEMENTS,P3,7,human,Chef d'atelier,1.0
+P3-T07,LOT REVETEMENTS,P3,4,human,Conducteur d'engins ,1.0
+P3-T07,LOT REVETEMENTS,P3,5,human,Conducteur d'engins ,1.0
+P3-T07,LOT REVETEMENTS,P3,6,human,Conducteur d'engins ,1.0
+P3-T07,LOT REVETEMENTS,P3,7,human,Conducteur d'engins ,1.0
+P3-T07,LOT REVETEMENTS,P3,4,human,Ouvriers,2.0
+P3-T07,LOT REVETEMENTS,P3,5,human,Ouvriers,2.0
+P3-T07,LOT REVETEMENTS,P3,6,human,Ouvriers,2.0
+P3-T07,LOT REVETEMENTS,P3,7,human,Ouvriers,2.0
+P3-T07,LOT REVETEMENTS,P3,4,human,Maçons en béton,1.0
+P3-T07,LOT REVETEMENTS,P3,5,human,Maçons en béton,1.0
+P3-T07,LOT REVETEMENTS,P3,6,human,Maçons en béton,1.0
+P3-T07,LOT REVETEMENTS,P3,7,human,Maçons en béton,1.0
+P3-T08,LOTS MENUISERIE,P3,3,material,Outils de menuiserie divers,1.0
+P3-T08,LOTS MENUISERIE,P3,4,material,Outils de menuiserie divers,1.0
+P3-T08,LOTS MENUISERIE,P3,5,material,Outils de menuiserie divers,1.0
+P3-T08,LOTS MENUISERIE,P3,6,material,Outils de menuiserie divers,1.0
+P3-T08,LOTS MENUISERIE,P3,7,material,Outils de menuiserie divers,1.0
+P3-T08,LOTS MENUISERIE,P3,3,material,divers materiel ,1.0
+P3-T08,LOTS MENUISERIE,P3,4,material,divers materiel ,1.0
+P3-T08,LOTS MENUISERIE,P3,5,material,divers materiel ,1.0
+P3-T08,LOTS MENUISERIE,P3,6,material,divers materiel ,1.0
+P3-T08,LOTS MENUISERIE,P3,7,material,divers materiel ,1.0
+P3-T08,LOTS MENUISERIE,P3,3,machine,Camion,1.0
+P3-T08,LOTS MENUISERIE,P3,4,machine,Camion,1.0
+P3-T08,LOTS MENUISERIE,P3,5,machine,Camion,1.0
+P3-T08,LOTS MENUISERIE,P3,6,machine,Camion,1.0
+P3-T08,LOTS MENUISERIE,P3,7,machine,Camion,1.0
+P3-T08,LOTS MENUISERIE,P3,3,human,Chef de projet,1.0
+P3-T08,LOTS MENUISERIE,P3,4,human,Chef de projet,1.0
+P3-T08,LOTS MENUISERIE,P3,5,human,Chef de projet,1.0
+P3-T08,LOTS MENUISERIE,P3,6,human,Chef de projet,1.0
+P3-T08,LOTS MENUISERIE,P3,7,human,Chef de projet,1.0
+P3-T08,LOTS MENUISERIE,P3,3,human,Chef d'atelier,1.0
+P3-T08,LOTS MENUISERIE,P3,4,human,Chef d'atelier,1.0
+P3-T08,LOTS MENUISERIE,P3,5,human,Chef d'atelier,1.0
+P3-T08,LOTS MENUISERIE,P3,6,human,Chef d'atelier,1.0
+P3-T08,LOTS MENUISERIE,P3,7,human,Chef d'atelier,1.0
+P3-T08,LOTS MENUISERIE,P3,3,human,Minuiserie,1.0
+P3-T08,LOTS MENUISERIE,P3,4,human,Minuiserie,1.0
+P3-T08,LOTS MENUISERIE,P3,5,human,Minuiserie,1.0
+P3-T08,LOTS MENUISERIE,P3,6,human,Minuiserie,1.0
+P3-T08,LOTS MENUISERIE,P3,7,human,Minuiserie,1.0
+P3-T08,LOTS MENUISERIE,P3,3,human,Ouvriers,2.0
+P3-T08,LOTS MENUISERIE,P3,4,human,Ouvriers,2.0
+P3-T08,LOTS MENUISERIE,P3,5,human,Ouvriers,2.0
+P3-T08,LOTS MENUISERIE,P3,6,human,Ouvriers,2.0
+P3-T08,LOTS MENUISERIE,P3,7,human,Ouvriers,2.0
+P3-T09,LOT PEINTURE,P3,7,material,Fournitures de peinture diverses,1.0
+P3-T09,LOT PEINTURE,P3,8,material,Fournitures de peinture diverses,1.0
+P3-T09,LOT PEINTURE,P3,7,material,divers materiel ,1.0
+P3-T09,LOT PEINTURE,P3,8,material,divers materiel ,1.0
+P3-T09,LOT PEINTURE,P3,7,machine,Camion,1.0
+P3-T09,LOT PEINTURE,P3,8,machine,Camion,1.0
+P3-T09,LOT PEINTURE,P3,7,human,Chef de projet,1.0
+P3-T09,LOT PEINTURE,P3,8,human,Chef de projet,1.0
+P3-T09,LOT PEINTURE,P3,7,human,Chef d'atelier,1.0
+P3-T09,LOT PEINTURE,P3,8,human,Chef d'atelier,1.0
+P3-T09,LOT PEINTURE,P3,7,human,Peintre,1.0
+P3-T09,LOT PEINTURE,P3,8,human,Peintre,1.0
+P3-T09,LOT PEINTURE,P3,7,human,Ouvriers,2.0
+P3-T09,LOT PEINTURE,P3,8,human,Ouvriers,2.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,4,material,Outils de plomberie divers,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,5,material,Outils de plomberie divers,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,6,material,Outils de plomberie divers,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,7,material,Outils de plomberie divers,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,8,material,Outils de plomberie divers,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,4,material,divers materiel ,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,5,material,divers materiel ,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,6,material,divers materiel ,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,7,material,divers materiel ,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,8,material,divers materiel ,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,4,machine,Camion,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,5,machine,Camion,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,6,machine,Camion,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,7,machine,Camion,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,8,machine,Camion,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,4,human,Chef de projet,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,5,human,Chef de projet,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,6,human,Chef de projet,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,7,human,Chef de projet,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,8,human,Chef de projet,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,4,human,Chef d'atelier,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,5,human,Chef d'atelier,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,6,human,Chef d'atelier,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,7,human,Chef d'atelier,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,8,human,Chef d'atelier,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,4,human,Conducteur d'engins ,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,5,human,Conducteur d'engins ,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,6,human,Conducteur d'engins ,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,7,human,Conducteur d'engins ,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,8,human,Conducteur d'engins ,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,4,human,Ouvriers,2.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,5,human,Ouvriers,2.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,6,human,Ouvriers,2.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,7,human,Ouvriers,2.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,8,human,Ouvriers,2.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,4,human,Plompier,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,5,human,Plompier,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,6,human,Plompier,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,7,human,Plompier,1.0
+P3-T10,PLOMBERIE & ASSAINISSEMENT,P3,8,human,Plompier,1.0
+P3-T11,ELECTRICITE,P3,3,material,Fournitures électriques diverses,1.0
+P3-T11,ELECTRICITE,P3,4,material,Fournitures électriques diverses,1.0
+P3-T11,ELECTRICITE,P3,5,material,Fournitures électriques diverses,1.0
+P3-T11,ELECTRICITE,P3,6,material,Fournitures électriques diverses,1.0
+P3-T11,ELECTRICITE,P3,7,material,Fournitures électriques diverses,1.0
+P3-T11,ELECTRICITE,P3,8,material,Fournitures électriques diverses,1.0
+P3-T11,ELECTRICITE,P3,3,material,divers materiel ,1.0
+P3-T11,ELECTRICITE,P3,4,material,divers materiel ,1.0
+P3-T11,ELECTRICITE,P3,5,material,divers materiel ,1.0
+P3-T11,ELECTRICITE,P3,6,material,divers materiel ,1.0
+P3-T11,ELECTRICITE,P3,7,material,divers materiel ,1.0
+P3-T11,ELECTRICITE,P3,8,material,divers materiel ,1.0
+P3-T11,ELECTRICITE,P3,3,machine,Camion,1.0
+P3-T11,ELECTRICITE,P3,4,machine,Camion,1.0
+P3-T11,ELECTRICITE,P3,5,machine,Camion,1.0
+P3-T11,ELECTRICITE,P3,6,machine,Camion,1.0
+P3-T11,ELECTRICITE,P3,7,machine,Camion,1.0
+P3-T11,ELECTRICITE,P3,8,machine,Camion,1.0
+P3-T11,ELECTRICITE,P3,3,human,Chef de projet,1.0
+P3-T11,ELECTRICITE,P3,4,human,Chef de projet,1.0
+P3-T11,ELECTRICITE,P3,5,human,Chef de projet,1.0
+P3-T11,ELECTRICITE,P3,6,human,Chef de projet,1.0
+P3-T11,ELECTRICITE,P3,7,human,Chef de projet,1.0
+P3-T11,ELECTRICITE,P3,8,human,Chef de projet,1.0
+P3-T11,ELECTRICITE,P3,3,human,Chef d'atelier,1.0
+P3-T11,ELECTRICITE,P3,4,human,Chef d'atelier,1.0
+P3-T11,ELECTRICITE,P3,5,human,Chef d'atelier,1.0
+P3-T11,ELECTRICITE,P3,6,human,Chef d'atelier,1.0
+P3-T11,ELECTRICITE,P3,7,human,Chef d'atelier,1.0
+P3-T11,ELECTRICITE,P3,8,human,Chef d'atelier,1.0
+P3-T11,ELECTRICITE,P3,3,human,Conducteur d'engins ,1.0
+P3-T11,ELECTRICITE,P3,4,human,Conducteur d'engins ,1.0
+P3-T11,ELECTRICITE,P3,5,human,Conducteur d'engins ,1.0
+P3-T11,ELECTRICITE,P3,6,human,Conducteur d'engins ,1.0
+P3-T11,ELECTRICITE,P3,7,human,Conducteur d'engins ,1.0
+P3-T11,ELECTRICITE,P3,8,human,Conducteur d'engins ,1.0
+P3-T11,ELECTRICITE,P3,3,human,Ouvriers,2.0
+P3-T11,ELECTRICITE,P3,4,human,Ouvriers,2.0
+P3-T11,ELECTRICITE,P3,5,human,Ouvriers,2.0
+P3-T11,ELECTRICITE,P3,6,human,Ouvriers,2.0
+P3-T11,ELECTRICITE,P3,7,human,Ouvriers,2.0
+P3-T11,ELECTRICITE,P3,8,human,Ouvriers,2.0
+P3-T11,ELECTRICITE,P3,3,human,Electricien,1.0
+P3-T11,ELECTRICITE,P3,4,human,Electricien,1.0
+P3-T11,ELECTRICITE,P3,5,human,Electricien,1.0
+P3-T11,ELECTRICITE,P3,6,human,Electricien,1.0
+P3-T11,ELECTRICITE,P3,7,human,Electricien,1.0
+P3-T11,ELECTRICITE,P3,8,human,Electricien,1.0

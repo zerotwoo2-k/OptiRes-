@@ -1,0 +1,18 @@
+﻿resource_category,machine_name,operating_cost_per_day_DA
+machine,Camion,25000
+machine,Dumpper,5000
+machine,Bétonnière,14000
+machine,Citerne,4000
+machine,Outils divers,2000
+machine,Outils de menuiserie,2000
+machine,Outils de plomberie,2000
+machine,Outils d'électricité,2000
+machine,Outils peinture,2000
+machine,Chargeur,25000
+machine,Pelle excavatrice,24000
+machine,Bulldozer,28000
+machine,Camion toupie,18000
+machine,Pompe à béton,22000
+machine,Grue fixe,35000
+machine,Chariot télescopique,20000
+,,

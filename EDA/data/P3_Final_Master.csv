@@ -1,0 +1,104 @@
+﻿task_id,task_name,start_month,end_month,duration_months,resource_category,resource_name,qty_required
+P3-T01,Lot Terrassement,1,2,1.5,materiel,divers materiel ,1
+P3-T01,Lot Terrassement,1,2,1.5,machine,Pelle excavatrice,2
+P3-T01,Lot Terrassement,1,2,1.5,machine,Chargeur,1
+P3-T01,Lot Terrassement,1,2,1.5,machine,Camion,1
+P3-T01,Lot Terrassement,1,2,1.5,machine,Bulldozer,1
+P3-T01,Lot Terrassement,1,2,1.5,machine,Camion toupie,1
+P3-T01,Lot Terrassement,1,2,1.5,machine,Pompe à béton,1
+P3-T01,Lot Terrassement,1,2,1.5,Human,Chef de projet,1
+P3-T01,Lot Terrassement,1,2,1.5,Human,Topographe ,1
+P3-T01,Lot Terrassement,1,2,1.5,Human,Chef d'atelier,1
+P3-T01,Lot Terrassement,1,2,1.5,Human,Conducteur d'engins ,1
+P3-T01,Lot Terrassement,1,2,1.5,Human,Ouvriers,2
+P3-T02,Lot infrastructure,1,2,1.5,materiel,divers materiel ,1
+P3-T02,Lot infrastructure,1,2,1.5,machine,Pelle excavatrice,2
+P3-T02,Lot infrastructure,1,2,1.5,machine,Chargeur,1
+P3-T02,Lot infrastructure,1,2,1.5,machine,Camion,1
+P3-T02,Lot infrastructure,1,2,1.5,machine,Bulldozer,1
+P3-T02,Lot infrastructure,1,2,1.5,machine,Camion toupie,1
+P3-T02,Lot infrastructure,1,2,1.5,machine,Pompe à béton,1
+P3-T02,Lot infrastructure,1,2,1.5,Human,Chef de projet,1
+P3-T02,Lot infrastructure,1,2,1.5,Human,Topographe ,1
+P3-T02,Lot infrastructure,1,2,1.5,Human,Chef d'atelier,1
+P3-T02,Lot infrastructure,1,2,1.5,Human,Conducteur d'engins ,1
+P3-T02,Lot infrastructure,1,2,1.5,Human,Ouvriers,3
+P3-T02,Lot infrastructure,1,2,1.5,Human,Maçons en béton,1
+P3-T03,LOT SUPERSTRUCTURE,2,4,2,materiel,divers materiel ,1
+P3-T03,LOT SUPERSTRUCTURE,2,4,2,machine,Camion toupie,1
+P3-T03,LOT SUPERSTRUCTURE,2,4,2,machine,Camion,1
+P3-T03,LOT SUPERSTRUCTURE,2,4,2,machine,Pompe à béton,1
+P3-T03,LOT SUPERSTRUCTURE,2,4,2,machine,Grue fixe,1
+P3-T03,LOT SUPERSTRUCTURE,2,4,2,machine,Chariot télescopique,1
+P3-T03,LOT SUPERSTRUCTURE,2,4,2,Human,Chef de projet,1
+P3-T03,LOT SUPERSTRUCTURE,2,4,2,Human,Topographe ,1
+P3-T03,LOT SUPERSTRUCTURE,2,4,2,Human,Chef d'atelier,1
+P3-T03,LOT SUPERSTRUCTURE,2,4,2,Human,Conducteur d'engins ,1
+P3-T03,LOT SUPERSTRUCTURE,2,4,2,Human,Ouvriers,3
+P3-T03,LOT SUPERSTRUCTURE,2,4,2,Human,Maçons en béton,1
+P3-T04,LOT ETANCHIETE,6,7,1,Material,divers materiel ,1
+P3-T04,LOT ETANCHIETE,6,7,1,materiel,Fournitures d'étanchéité,1
+P3-T04,LOT ETANCHIETE,6,7,1,machine,Grue fixe,1
+P3-T04,LOT ETANCHIETE,6,7,1,machine,Chariot télescopique,1
+P3-T04,LOT ETANCHIETE,6,7,1,machine,Camion,1
+P3-T04,LOT ETANCHIETE,6,7,1,Human,Chef de projet,1
+P3-T04,LOT ETANCHIETE,6,7,1,Human,,3
+P3-T04,LOT ETANCHIETE,6,7,1,Human,Chef d'atelier,1
+P3-T04,LOT ETANCHIETE,6,7,1,Human,Ouvriers,2
+P3-T05,LOT MAÇONNERIE,3,6,3,materiel,divers materiel ,1
+P3-T05,LOT MAÇONNERIE,3,6,3,machine,Grue fixe,1
+P3-T05,LOT MAÇONNERIE,3,6,3,machine,Chariot télescopique,1
+P3-T05,LOT MAÇONNERIE,3,6,3,machine,Camion,1
+P3-T05,LOT MAÇONNERIE,3,6,3,Human,Chef de projet,1
+P3-T05,LOT MAÇONNERIE,3,6,3,Human,Chef d'atelier,1
+P3-T05,LOT MAÇONNERIE,3,6,3,Human,Conducteur d'engins ,1
+P3-T05,LOT MAÇONNERIE,3,6,3,Human,Ouvriers,3
+P3-T05,LOT MAÇONNERIE,3,6,3,Human,Maçons en béton,1
+P3-T06, LOT ENDUITS,4,6,2.75,materiel,divers materiel ,1
+P3-T06, LOT ENDUITS,4,6,2.75,machine,Grue fixe,1
+P3-T06, LOT ENDUITS,4,6,2.75,machine,Chariot télescopique,1
+P3-T06, LOT ENDUITS,4,6,2.75,machine,Camion,1
+P3-T06, LOT ENDUITS,4,6,2.75,Human,Chef de projet,1
+P3-T06, LOT ENDUITS,4,6,2.75,Human,Chef d'atelier,1
+P3-T06, LOT ENDUITS,4,6,2.75,Human,Conducteur d'engins ,1
+P3-T06, LOT ENDUITS,4,6,2.75,Human,Ouvriers,2
+P3-T06, LOT ENDUITS,4,6,2.75,Human,Maçons en béton,1
+P3-T07,LOT REVETEMENTS,4,7,2.5,materiel,divers materiel ,1
+P3-T07,LOT REVETEMENTS,4,7,2.5,machine,Grue fixe,1
+P3-T07,LOT REVETEMENTS,4,7,2.5,machine,Chariot télescopique,1
+P3-T07,LOT REVETEMENTS,4,7,2.5,machine,Camion,1
+P3-T07,LOT REVETEMENTS,4,7,2.5,Human,Chef de projet,1
+P3-T07,LOT REVETEMENTS,4,7,2.5,Human,Chef d'atelier,1
+P3-T07,LOT REVETEMENTS,4,7,2.5,Human,Conducteur d'engins ,1
+P3-T07,LOT REVETEMENTS,4,7,2.5,Human,Ouvriers,2
+P3-T07,LOT REVETEMENTS,4,7,2.5,Human,Maçons en béton,1
+P3-T08,LOTS MENUISERIE,3,7,4.25,materiel,Outils de menuiserie divers,1
+P3-T08,LOTS MENUISERIE,3,7,4.25,materiel,divers materiel ,1
+P3-T08,LOTS MENUISERIE,3,7,4.25,machine,Camion,1
+P3-T08,LOTS MENUISERIE,3,7,4.25,Human,Chef de projet,1
+P3-T08,LOTS MENUISERIE,3,7,4.25,Human,Chef d'atelier,1
+P3-T08,LOTS MENUISERIE,3,7,4.25,Human,Minuiserie,1
+P3-T08,LOTS MENUISERIE,3,7,4.25,Human,Ouvriers,2
+P3-T09,LOT PEINTURE,7,8,2,materiel,Fournitures de peinture diverses,1
+P3-T09,LOT PEINTURE,7,8,2,materiel,divers materiel ,1
+P3-T09,LOT PEINTURE,7,8,2,machine,Camion,1
+P3-T09,LOT PEINTURE,7,8,2,Human,Chef de projet,1
+P3-T09,LOT PEINTURE,7,8,2,Human,Chef d'atelier,1
+P3-T09,LOT PEINTURE,7,8,2,Human,Peintre,1
+P3-T09,LOT PEINTURE,7,8,2,Human,Ouvriers,2
+P3-T10,PLOMBERIE & ASSAINISSEMENT,4,8,3.5,materiel,Outils de plomberie divers,1
+P3-T10,PLOMBERIE & ASSAINISSEMENT,4,8,3.5,materiel,divers materiel ,1
+P3-T10,PLOMBERIE & ASSAINISSEMENT,4,8,3.5,machine,Camion,1
+P3-T10,PLOMBERIE & ASSAINISSEMENT,4,8,3.5,Human,Chef de projet,1
+P3-T10,PLOMBERIE & ASSAINISSEMENT,4,8,3.5,Human,Chef d'atelier,1
+P3-T10,PLOMBERIE & ASSAINISSEMENT,4,8,3.5,Human,Conducteur d'engins ,1
+P3-T10,PLOMBERIE & ASSAINISSEMENT,4,8,3.5,Human,Ouvriers,2
+P3-T10,PLOMBERIE & ASSAINISSEMENT,4,8,3.5,Human,Plompier,1
+P3-T11,ELECTRICITE,3,8,4.75,materiel,Fournitures électriques diverses,1
+P3-T11,ELECTRICITE,3,8,4.75,materiel,divers materiel ,1
+P3-T11,ELECTRICITE,3,8,4.75,machine,Camion,1
+P3-T11,ELECTRICITE,3,8,4.75,Human,Chef de projet,1
+P3-T11,ELECTRICITE,3,8,4.75,Human,Chef d'atelier,1
+P3-T11,ELECTRICITE,3,8,4.75,Human,Conducteur d'engins ,1
+P3-T11,ELECTRICITE,3,8,4.75,Human,Ouvriers,2
+P3-T11,ELECTRICITE,3,8,4.75,Human,Electricien,1

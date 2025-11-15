@@ -1,0 +1,15 @@
+﻿resource_category,role,operating_cost_per_month_DA
+human,Chef d'équipe,60000
+human,Conducteur d'engins,50000
+human,Manœuvre,35000
+human,Maçon,45000
+human,Menuisier,40000
+human,Plombier,40000
+human,Électricien,40000
+human,Peintre,40000
+human,Monteur réseaux AEP,40000
+human,Topographe,55000
+human,Chef d'atelier,50000
+human,Ouvriers,45000
+human,Maçons en béton,35000
+human,Chef de projet,60000
